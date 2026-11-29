@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:06:25.236Z",
+  "generatedAt": "2026-11-29T16:11:56.156Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3435,11 +3435,11 @@
       "traffic": [
         {
           "label": "Busca no YouTube",
-          "views": 750
+          "views": 751
         },
         {
           "label": "Shorts",
-          "views": 615
+          "views": 611
         },
         {
           "label": "Inscritos (feed)",
@@ -3484,7 +3484,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 1575
+          "views": 1571
         },
         {
           "label": "Computador",
@@ -3502,7 +3502,7 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 1097
+          "views": 1093
         },
         {
           "label": "Página de exibição",
@@ -3516,7 +3516,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 1676
+          "views": 1672
         },
         {
           "label": "Inscritos",
@@ -4352,7 +4352,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-11-29T07:06:25.292Z",
+      "generatedAt": "2026-11-29T16:11:56.238Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4362,7 +4362,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-11-29T07:06:25.292Z",
+      "generatedAt": "2026-11-29T16:11:56.238Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
