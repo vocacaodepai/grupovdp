@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:11:56.156Z",
+  "generatedAt": "2026-11-29T22:41:17.853Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3427,6 +3427,17 @@
         0,
         0,
         "20261126"
+      ],
+      [
+        29,
+        3,
+        14,
+        0,
+        0,
+        -3,
+        0,
+        2,
+        "20261127"
       ]
     ]
   },
@@ -3435,15 +3446,15 @@
       "traffic": [
         {
           "label": "Busca no YouTube",
-          "views": 751
+          "views": 771
         },
         {
           "label": "Shorts",
-          "views": 611
+          "views": 620
         },
         {
           "label": "Inscritos (feed)",
-          "views": 287
+          "views": 289
         },
         {
           "label": "Vídeos relacionados",
@@ -3484,15 +3495,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 1571
+          "views": 1596
         },
         {
           "label": "Computador",
-          "views": 170
+          "views": 173
         },
         {
           "label": "TV",
-          "views": 74
+          "views": 79
         },
         {
           "label": "Tablet",
@@ -3502,25 +3513,25 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 1093
+          "views": 1115
         },
         {
           "label": "Página de exibição",
-          "views": 544
+          "views": 554
         },
         {
           "label": "Explorar/Início",
-          "views": 212
+          "views": 213
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 1672
+          "views": 1700
         },
         {
           "label": "Inscritos",
-          "views": 177
+          "views": 182
         }
       ]
     }
@@ -3553,12 +3564,12 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 201,
+        "views": 202,
         "likes": 9,
         "comments": 0,
         "minutes": 117,
         "subsGained": 1,
-        "avgDuration": 102
+        "avgDuration": 101
       },
       {
         "id": "YH-tYLN1t14",
@@ -3586,7 +3597,7 @@
         "id": "hTyGpYeHM0A",
         "title": "VIDA DE FÉ (Parte 1) | SÃO JOSEMARIA ESCRIVÁ",
         "thumb": "https://i.ytimg.com/vi/hTyGpYeHM0A/mqdefault.jpg",
-        "views": 88,
+        "views": 89,
         "likes": 6,
         "comments": 0,
         "minutes": 93,
@@ -3597,7 +3608,7 @@
         "id": "oJSjV_1pqw0",
         "title": "Coração — Ponto 157 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/oJSjV_1pqw0/mqdefault.jpg",
-        "views": 61,
+        "views": 62,
         "likes": 4,
         "comments": 0,
         "minutes": 4,
@@ -3638,6 +3649,17 @@
         "avgDuration": 14
       },
       {
+        "id": "8bvF8CH5TMI",
+        "title": "Caminho, 86 - Oração | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/8bvF8CH5TMI/mqdefault.jpg",
+        "views": 25,
+        "likes": 0,
+        "comments": 0,
+        "minutes": 2,
+        "subsGained": 0,
+        "avgDuration": 11
+      },
+      {
         "id": "9Q6A-V0ewhI",
         "title": "Coração — Ponto 158 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/9Q6A-V0ewhI/mqdefault.jpg",
@@ -3660,6 +3682,17 @@
         "avgDuration": 70
       },
       {
+        "id": "KnTr-LDA8J0",
+        "title": "VIDA DE FÉ (Parte 2) | SÃO JOSEMARIA ESCRIVÁ",
+        "thumb": "https://i.ytimg.com/vi/KnTr-LDA8J0/mqdefault.jpg",
+        "views": 23,
+        "likes": 1,
+        "comments": 0,
+        "minutes": 26,
+        "subsGained": 0,
+        "avgDuration": 175
+      },
+      {
         "id": "P_wJXOwhhdM",
         "title": "Caminho, 80 - Direção Espiritual | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/P_wJXOwhhdM/mqdefault.jpg",
@@ -3669,28 +3702,6 @@
         "minutes": 2,
         "subsGained": 0,
         "avgDuration": 19
-      },
-      {
-        "id": "KnTr-LDA8J0",
-        "title": "VIDA DE FÉ (Parte 2) | SÃO JOSEMARIA ESCRIVÁ",
-        "thumb": "https://i.ytimg.com/vi/KnTr-LDA8J0/mqdefault.jpg",
-        "views": 22,
-        "likes": 1,
-        "comments": 0,
-        "minutes": 26,
-        "subsGained": 0,
-        "avgDuration": 175
-      },
-      {
-        "id": "8bvF8CH5TMI",
-        "title": "Caminho, 86 - Oração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/8bvF8CH5TMI/mqdefault.jpg",
-        "views": 21,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 10
       }
     ]
   },
@@ -3799,6 +3810,10 @@
       [
         0,
         "20261126"
+      ],
+      [
+        0,
+        "20261127"
       ]
     ],
     "6lLfDlB3VN8": [
@@ -3909,6 +3924,10 @@
       [
         1,
         "20261126"
+      ],
+      [
+        0,
+        "20261127"
       ]
     ],
     "7RGfTpN1Vtc": [
@@ -4019,6 +4038,10 @@
       [
         4,
         "20261126"
+      ],
+      [
+        1,
+        "20261127"
       ]
     ],
     "YH-tYLN1t14": [
@@ -4129,6 +4152,10 @@
       [
         1,
         "20261126"
+      ],
+      [
+        0,
+        "20261127"
       ]
     ],
     "KoZbtgKS-Vw": [
@@ -4239,6 +4266,10 @@
       [
         0,
         "20261126"
+      ],
+      [
+        0,
+        "20261127"
       ]
     ],
     "hTyGpYeHM0A": [
@@ -4345,6 +4376,10 @@
       [
         0,
         "20261126"
+      ],
+      [
+        1,
+        "20261127"
       ]
     ]
   },
@@ -4352,7 +4387,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-11-29T16:11:56.238Z",
+      "generatedAt": "2026-11-29T22:41:17.892Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4362,7 +4397,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-11-29T16:11:56.238Z",
+      "generatedAt": "2026-11-29T22:41:17.892Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4378,7 +4413,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 700,
-      "shortsViews90d": 26889
+      "shortsViews90d": 26912
     },
     "1.2": {
       "asOf": "2026-11-29",
