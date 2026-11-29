@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:36:27.126Z",
+  "generatedAt": "2026-11-28T23:59:54.169Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3388,6 +3388,17 @@
         0,
         0,
         "20261125"
+      ],
+      [
+        68,
+        34,
+        65,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "20261126"
       ]
     ]
   },
@@ -3396,19 +3407,19 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 873
+          "views": 889
         },
         {
           "label": "Busca no YouTube",
-          "views": 765
+          "views": 791
         },
         {
           "label": "Inscritos (feed)",
-          "views": 297
+          "views": 302
         },
         {
           "label": "Vídeos relacionados",
-          "views": 77
+          "views": 78
         },
         {
           "label": "Notificações",
@@ -3416,7 +3427,7 @@
         },
         {
           "label": "Página do canal",
-          "views": 23
+          "views": 45
         },
         {
           "label": "Link externo",
@@ -3435,7 +3446,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 904
+          "views": 962
         },
         {
           "label": "Portugal",
@@ -3445,11 +3456,11 @@
       "device": [
         {
           "label": "Celular",
-          "views": 1816
+          "views": 1879
         },
         {
           "label": "Computador",
-          "views": 185
+          "views": 194
         },
         {
           "label": "TV",
@@ -3463,25 +3474,25 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 1350
+          "views": 1400
         },
         {
           "label": "Página de exibição",
-          "views": 559
+          "views": 580
         },
         {
           "label": "Explorar/Início",
-          "views": 221
+          "views": 222
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 1922
+          "views": 1992
         },
         {
           "label": "Inscritos",
-          "views": 208
+          "views": 210
         }
       ]
     }
@@ -3492,7 +3503,7 @@
         "id": "YH-tYLN1t14",
         "title": "Coração — Ponto 159 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/YH-tYLN1t14/mqdefault.jpg",
-        "views": 308,
+        "views": 309,
         "likes": 25,
         "comments": 0,
         "minutes": 21,
@@ -3514,7 +3525,7 @@
         "id": "6lLfDlB3VN8",
         "title": "Coração — Ponto 160 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/6lLfDlB3VN8/mqdefault.jpg",
-        "views": 227,
+        "views": 228,
         "likes": 12,
         "comments": 0,
         "minutes": 8,
@@ -3525,12 +3536,12 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 213,
+        "views": 217,
         "likes": 9,
         "comments": 0,
         "minutes": 119,
         "subsGained": 2,
-        "avgDuration": 99
+        "avgDuration": 97
       },
       {
         "id": "KoZbtgKS-Vw",
@@ -3547,7 +3558,7 @@
         "id": "oJSjV_1pqw0",
         "title": "Coração — Ponto 157 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/oJSjV_1pqw0/mqdefault.jpg",
-        "views": 96,
+        "views": 98,
         "likes": 6,
         "comments": 0,
         "minutes": 8,
@@ -3558,10 +3569,10 @@
         "id": "hTyGpYeHM0A",
         "title": "VIDA DE FÉ (Parte 1) | SÃO JOSEMARIA ESCRIVÁ",
         "thumb": "https://i.ytimg.com/vi/hTyGpYeHM0A/mqdefault.jpg",
-        "views": 91,
+        "views": 90,
         "likes": 7,
         "comments": 0,
-        "minutes": 101,
+        "minutes": 100,
         "subsGained": 1,
         "avgDuration": 156
       },
@@ -3569,10 +3580,10 @@
         "id": "9Q6A-V0ewhI",
         "title": "Coração — Ponto 158 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/9Q6A-V0ewhI/mqdefault.jpg",
-        "views": 63,
+        "views": 66,
         "likes": 9,
         "comments": 0,
-        "minutes": 3,
+        "minutes": 4,
         "subsGained": 0,
         "avgDuration": 16
       },
@@ -3580,12 +3591,23 @@
         "id": "unsAby0zpgk",
         "title": "Vida de Oração — Parte 2 | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/unsAby0zpgk/mqdefault.jpg",
-        "views": 44,
+        "views": 45,
         "likes": 6,
         "comments": 0,
         "minutes": 122,
         "subsGained": 3,
-        "avgDuration": 215
+        "avgDuration": 210
+      },
+      {
+        "id": "yDiwBB073_Y",
+        "title": "Caminho 133 - Santa Pureza - Sao Josemaria Escriva",
+        "thumb": "https://i.ytimg.com/vi/yDiwBB073_Y/mqdefault.jpg",
+        "views": 27,
+        "likes": 0,
+        "comments": 0,
+        "minutes": 1,
+        "subsGained": 0,
+        "avgDuration": 6
       },
       {
         "id": "yzMdMrC3Qjk",
@@ -3599,17 +3621,6 @@
         "avgDuration": 14
       },
       {
-        "id": "yDiwBB073_Y",
-        "title": "Caminho 133 - Santa Pureza - Sao Josemaria Escriva",
-        "thumb": "https://i.ytimg.com/vi/yDiwBB073_Y/mqdefault.jpg",
-        "views": 26,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 6
-      },
-      {
         "id": "op5_mAJvwzA",
         "title": "O SEGREDO DA SANTIDADE QUE QUASE NINGUÉM PERCEBE | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/op5_mAJvwzA/mqdefault.jpg",
@@ -3619,6 +3630,17 @@
         "minutes": 3,
         "subsGained": 0,
         "avgDuration": 70
+      },
+      {
+        "id": "P_wJXOwhhdM",
+        "title": "Caminho, 80 - Direção Espiritual | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/P_wJXOwhhdM/mqdefault.jpg",
+        "views": 23,
+        "likes": 0,
+        "comments": 0,
+        "minutes": 2,
+        "subsGained": 0,
+        "avgDuration": 19
       },
       {
         "id": "KnTr-LDA8J0",
@@ -3632,26 +3654,15 @@
         "avgDuration": 175
       },
       {
-        "id": "P_wJXOwhhdM",
-        "title": "Caminho, 80 - Direção Espiritual | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/P_wJXOwhhdM/mqdefault.jpg",
-        "views": 22,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 2,
-        "subsGained": 0,
-        "avgDuration": 19
-      },
-      {
-        "id": "YjWuSJNFRPw",
-        "title": "Caminho, 87 - Oração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/YjWuSJNFRPw/mqdefault.jpg",
+        "id": "8bvF8CH5TMI",
+        "title": "Caminho, 86 - Oração | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/8bvF8CH5TMI/mqdefault.jpg",
         "views": 21,
         "likes": 0,
         "comments": 0,
         "minutes": 1,
         "subsGained": 0,
-        "avgDuration": 9
+        "avgDuration": 10
       }
     ]
   },
@@ -3764,6 +3775,10 @@
       [
         0,
         "20261125"
+      ],
+      [
+        1,
+        "20261126"
       ]
     ],
     "p5Cv6amm30o": [
@@ -3866,6 +3881,10 @@
       [
         0,
         "20261125"
+      ],
+      [
+        0,
+        "20261126"
       ]
     ],
     "6lLfDlB3VN8": [
@@ -3972,6 +3991,10 @@
       [
         0,
         "20261125"
+      ],
+      [
+        1,
+        "20261126"
       ]
     ],
     "7RGfTpN1Vtc": [
@@ -4082,6 +4105,10 @@
       [
         8,
         "20261125"
+      ],
+      [
+        4,
+        "20261126"
       ]
     ],
     "KoZbtgKS-Vw": [
@@ -4188,6 +4215,10 @@
       [
         0,
         "20261125"
+      ],
+      [
+        0,
+        "20261126"
       ]
     ],
     "oJSjV_1pqw0": [
@@ -4298,6 +4329,10 @@
       [
         0,
         "20261125"
+      ],
+      [
+        2,
+        "20261126"
       ]
     ]
   },
@@ -4305,7 +4340,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-11-28T18:36:27.179Z",
+      "generatedAt": "2026-11-28T23:59:54.218Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4315,7 +4350,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-11-28T18:36:27.179Z",
+      "generatedAt": "2026-11-28T23:59:54.218Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4330,8 +4365,8 @@
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
-      "watchHours12m": 699,
-      "shortsViews90d": 27530
+      "watchHours12m": 700,
+      "shortsViews90d": 27591
     },
     "1.2": {
       "asOf": "2026-11-28",
