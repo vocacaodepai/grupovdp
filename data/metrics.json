@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:42:59.505Z",
+  "generatedAt": "2026-11-30T14:32:08.822Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3161,6 +3161,10 @@
       [
         "9.0",
         "20261128"
+      ],
+      [
+        "9.0",
+        "20261129"
       ]
     ]
   },
@@ -3470,11 +3474,11 @@
       "traffic": [
         {
           "label": "Busca no YouTube",
-          "views": 732
+          "views": 733
         },
         {
           "label": "Shorts",
-          "views": 429
+          "views": 428
         },
         {
           "label": "Inscritos (feed)",
@@ -3486,7 +3490,7 @@
         },
         {
           "label": "Página do canal",
-          "views": 45
+          "views": 48
         },
         {
           "label": "Notificações",
@@ -3519,7 +3523,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 1319
+          "views": 1323
         },
         {
           "label": "Computador",
@@ -3537,7 +3541,7 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 860
+          "views": 864
         },
         {
           "label": "Página de exibição",
@@ -3551,7 +3555,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 1469
+          "views": 1473
         },
         {
           "label": "Inscritos",
@@ -4395,7 +4399,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-11-30T03:42:59.544Z",
+      "generatedAt": "2026-11-30T14:32:08.872Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4405,7 +4409,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-11-30T03:42:59.544Z",
+      "generatedAt": "2026-11-30T14:32:08.872Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -7380,6 +7384,10 @@
           [
             "9.0",
             "20261128"
+          ],
+          [
+            "9.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -7590,6 +7598,10 @@
           [
             "76.0",
             "20261128"
+          ],
+          [
+            "78.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -7796,6 +7808,10 @@
           [
             "29.0",
             "20261128"
+          ],
+          [
+            "29.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -8096,6 +8112,10 @@
           [
             "1.0",
             "20261128"
+          ],
+          [
+            "1.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -8362,6 +8382,10 @@
           [
             "1.0",
             "20261128"
+          ],
+          [
+            "1.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -8504,6 +8528,10 @@
           [
             "6.0",
             "20261128"
+          ],
+          [
+            "9.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -9000,6 +9028,10 @@
           [
             "7.0",
             "20261128"
+          ],
+          [
+            "8.0",
+            "20261129"
           ]
         ],
         "facebook": [
@@ -9062,9 +9094,18 @@
       }
     },
     "8407879": {
-      "label": "YangLed",
-      "series": {},
-      "errors": {}
+      "label": "Yang Led",
+      "series": {
+        "instagram": [
+          [
+            "2109.0",
+            "20261129"
+          ]
+        ]
+      },
+      "errors": {
+        "facebook": "ainda sem dados"
+      }
     }
   }
 }
