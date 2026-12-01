@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:58:45.970Z",
+  "generatedAt": "2026-12-01T23:41:05.441Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3501,6 +3501,17 @@
         0,
         1,
         "20261128"
+      ],
+      [
+        21,
+        2,
+        12,
+        0,
+        0,
+        1,
+        0,
+        0,
+        "20261129"
       ]
     ]
   },
@@ -3509,11 +3520,11 @@
       "traffic": [
         {
           "label": "Busca no YouTube",
-          "views": 697
+          "views": 716
         },
         {
           "label": "Inscritos (feed)",
-          "views": 221
+          "views": 222
         },
         {
           "label": "Shorts",
@@ -3537,7 +3548,7 @@
         },
         {
           "label": "Outro",
-          "views": 6
+          "views": 7
         }
       ]
     }
@@ -3554,15 +3565,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 985
+          "views": 1001
         },
         {
           "label": "Computador",
-          "views": 146
+          "views": 149
         },
         {
           "label": "TV",
-          "views": 65
+          "views": 67
         },
         {
           "label": "Tablet",
@@ -3572,21 +3583,21 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 570
+          "views": 582
         },
         {
           "label": "Página de exibição",
-          "views": 487
+          "views": 495
         },
         {
           "label": "Explorar/Início",
-          "views": 164
+          "views": 165
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 1147
+          "views": 1168
         },
         {
           "label": "Inscritos",
@@ -3601,12 +3612,12 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 190,
-        "likes": 9,
+        "views": 200,
+        "likes": 10,
         "comments": 0,
-        "minutes": 112,
+        "minutes": 114,
         "subsGained": 1,
-        "avgDuration": 103
+        "avgDuration": 99
       },
       {
         "id": "hTyGpYeHM0A",
@@ -3711,7 +3722,7 @@
         "id": "KnTr-LDA8J0",
         "title": "VIDA DE FÉ (Parte 2) | SÃO JOSEMARIA ESCRIVÁ",
         "thumb": "https://i.ytimg.com/vi/KnTr-LDA8J0/mqdefault.jpg",
-        "views": 21,
+        "views": 22,
         "likes": 1,
         "comments": 0,
         "minutes": 20,
@@ -3730,6 +3741,17 @@
         "avgDuration": 10
       },
       {
+        "id": "frAwIBOvazs",
+        "title": "Caminho 132 - Santa Pureza - Sao Josemaria Escriva",
+        "thumb": "https://i.ytimg.com/vi/frAwIBOvazs/mqdefault.jpg",
+        "views": 20,
+        "likes": -1,
+        "comments": 0,
+        "minutes": 0,
+        "subsGained": 0,
+        "avgDuration": 6
+      },
+      {
         "id": "op5_mAJvwzA",
         "title": "O SEGREDO DA SANTIDADE QUE QUASE NINGUÉM PERCEBE | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/op5_mAJvwzA/mqdefault.jpg",
@@ -3739,17 +3761,6 @@
         "minutes": 3,
         "subsGained": 0,
         "avgDuration": 70
-      },
-      {
-        "id": "frAwIBOvazs",
-        "title": "Caminho 132 - Santa Pureza - Sao Josemaria Escriva",
-        "thumb": "https://i.ytimg.com/vi/frAwIBOvazs/mqdefault.jpg",
-        "views": 19,
-        "likes": -1,
-        "comments": 0,
-        "minutes": 0,
-        "subsGained": 0,
-        "avgDuration": 7
       },
       {
         "id": "oJSjV_1pqw0",
@@ -3873,6 +3884,10 @@
       [
         6,
         "20261128"
+      ],
+      [
+        10,
+        "20261129"
       ]
     ],
     "hTyGpYeHM0A": [
@@ -3983,6 +3998,10 @@
       [
         0,
         "20261128"
+      ],
+      [
+        0,
+        "20261129"
       ]
     ],
     "KoZbtgKS-Vw": [
@@ -4093,6 +4112,10 @@
       [
         1,
         "20261128"
+      ],
+      [
+        0,
+        "20261129"
       ]
     ],
     "p5Cv6amm30o": [
@@ -4203,6 +4226,10 @@
       [
         0,
         "20261128"
+      ],
+      [
+        0,
+        "20261129"
       ]
     ],
     "6lLfDlB3VN8": [
@@ -4313,6 +4340,10 @@
       [
         0,
         "20261128"
+      ],
+      [
+        0,
+        "20261129"
       ]
     ],
     "yzMdMrC3Qjk": [
@@ -4423,6 +4454,10 @@
       [
         5,
         "20261128"
+      ],
+      [
+        0,
+        "20261129"
       ]
     ]
   },
@@ -4430,7 +4465,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-01T04:58:46.019Z",
+      "generatedAt": "2026-12-01T23:41:05.486Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4440,7 +4475,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-01T04:58:46.019Z",
+      "generatedAt": "2026-12-01T23:41:05.486Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4456,7 +4491,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 700,
-      "shortsViews90d": 26555
+      "shortsViews90d": 26574
     },
     "1.2": {
       "asOf": "2026-12-01",
@@ -6488,7 +6523,8 @@
         ]
       },
       "errors": {
-        "facebook": "ainda sem dados"
+        "facebook": "ainda sem dados",
+        "youtube": "ainda sem dados"
       }
     },
     "6849741": {
