@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:51:50.658Z",
+  "generatedAt": "2026-12-13T07:47:57.529Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -333,6 +333,10 @@
       [
         "8",
         "20261212"
+      ],
+      [
+        "8",
+        "20261213"
       ]
     ],
     "2.1": [
@@ -1785,6 +1789,10 @@
       [
         "28.0",
         "20261211"
+      ],
+      [
+        "28.0",
+        "20261212"
       ]
     ],
     "8.2": [
@@ -2377,7 +2385,7 @@
         "140.0",
         "8187.0",
         "10561.0",
-        "768.0",
+        "770.0",
         "6.0",
         null,
         "20261103"
@@ -2413,7 +2421,7 @@
         "420.0",
         "3745.0",
         "5122.0",
-        "383.0",
+        "384.0",
         "8.0",
         null,
         "20261107"
@@ -2458,7 +2466,7 @@
         "483.0",
         "2921.0",
         "4084.0",
-        "503.0",
+        "502.0",
         "10.0",
         null,
         "20261112"
@@ -2467,7 +2475,7 @@
         "509.0",
         "2888.0",
         "4104.0",
-        "297.0",
+        "296.0",
         "9.0",
         null,
         "20261113"
@@ -2476,7 +2484,7 @@
         "534.0",
         "2441.0",
         "3419.0",
-        "468.0",
+        "467.0",
         "10.0",
         null,
         "20261114"
@@ -2485,7 +2493,7 @@
         "608.0",
         "9019.0",
         "14786.0",
-        "1302.0",
+        "1301.0",
         "10.0",
         null,
         "20261115"
@@ -2629,7 +2637,7 @@
         "716.0",
         "2379.0",
         "2958.0",
-        "957.0",
+        "964.0",
         "6.0",
         null,
         "20261201"
@@ -2692,7 +2700,7 @@
         "750.0",
         "362.0",
         "599.0",
-        "35.0",
+        "36.0",
         "7.0",
         null,
         "20261208"
@@ -2717,12 +2725,21 @@
       ],
       [
         "757.0",
-        "402.0",
-        "568.0",
-        "32.0",
+        "411.0",
+        "589.0",
+        "40.0",
         "7.0",
         null,
         "20261211"
+      ],
+      [
+        "762.0",
+        "433.0",
+        "691.0",
+        "43.0",
+        "7.0",
+        null,
+        "20261212"
       ]
     ],
     "8.3": [
@@ -3415,6 +3432,10 @@
       [
         "854",
         "20261212"
+      ],
+      [
+        "852",
+        "20261213"
       ]
     ],
     "3.2": [
@@ -3565,22 +3586,15 @@
       [
         "8.0",
         "20261211"
+      ],
+      [
+        "8.0",
+        "20261212"
       ]
     ]
   },
   "detailRows": {
     "2.2": [
-      [
-        38,
-        35,
-        150,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "20261113"
-      ],
       [
         33,
         8,
@@ -3866,6 +3880,17 @@
         0,
         0,
         "20261209"
+      ],
+      [
+        484,
+        32,
+        14,
+        4,
+        0,
+        27,
+        0,
+        0,
+        "20261210"
       ]
     ]
   },
@@ -3874,23 +3899,27 @@
       "traffic": [
         {
           "label": "Busca no YouTube",
-          "views": 651
-        },
-        {
-          "label": "Inscritos (feed)",
-          "views": 122
+          "views": 661
         },
         {
           "label": "Shorts",
-          "views": 58
+          "views": 483
+        },
+        {
+          "label": "Inscritos (feed)",
+          "views": 129
         },
         {
           "label": "Vídeos relacionados",
-          "views": 39
+          "views": 37
         },
         {
           "label": "Página do canal",
           "views": 34
+        },
+        {
+          "label": "Notificações",
+          "views": 10
         },
         {
           "label": "Outro",
@@ -3898,10 +3927,6 @@
         },
         {
           "label": "Link externo",
-          "views": 7
-        },
-        {
-          "label": "Hashtags",
           "views": 3
         }
       ]
@@ -3909,53 +3934,62 @@
   },
   "audience": {
     "2.2": {
-      "ageGender": [],
+      "ageGender": [
+        {
+          "label": "65+ · Homens",
+          "pct": 52.4
+        },
+        {
+          "label": "65+ · Mulheres",
+          "pct": 47.6
+        }
+      ],
       "countries": [
         {
           "label": "Brasil",
-          "views": 276
+          "views": 641
         }
       ],
       "device": [
         {
           "label": "Celular",
-          "views": 721
+          "views": 1136
         },
         {
           "label": "Computador",
-          "views": 142
+          "views": 156
         },
         {
           "label": "TV",
-          "views": 48
+          "views": 60
         },
         {
           "label": "Tablet",
-          "views": 13
+          "views": 18
         }
       ],
       "playbackLocation": [
         {
-          "label": "Página de exibição",
-          "views": 429
+          "label": "Feed de Shorts",
+          "views": 842
         },
         {
-          "label": "Feed de Shorts",
-          "views": 413
+          "label": "Página de exibição",
+          "views": 444
         },
         {
           "label": "Explorar/Início",
-          "views": 82
+          "views": 84
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 896
+          "views": 1315
         },
         {
           "label": "Inscritos",
-          "views": 28
+          "views": 55
         }
       ]
     }
@@ -3963,43 +3997,43 @@
   "itemVideos": {
     "2.2": [
       {
+        "id": "pmkA8oRPrsM",
+        "title": "Caminho 162 — Coração | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/pmkA8oRPrsM/mqdefault.jpg",
+        "views": 452,
+        "likes": 30,
+        "comments": 0,
+        "minutes": 26,
+        "subsGained": 4,
+        "avgDuration": 12
+      },
+      {
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 156,
+        "views": 155,
         "likes": 10,
         "comments": 0,
-        "minutes": 77,
+        "minutes": 74,
         "subsGained": 1,
-        "avgDuration": 90
+        "avgDuration": 92
       },
       {
         "id": "hTyGpYeHM0A",
         "title": "VIDA DE FÉ (Parte 1) | SÃO JOSEMARIA ESCRIVÁ",
         "thumb": "https://i.ytimg.com/vi/hTyGpYeHM0A/mqdefault.jpg",
-        "views": 72,
+        "views": 74,
         "likes": 3,
         "comments": 0,
-        "minutes": 56,
+        "minutes": 59,
         "subsGained": 0,
-        "avgDuration": 115
-      },
-      {
-        "id": "yzMdMrC3Qjk",
-        "title": "Caminho 135 — Santa Pureza | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/yzMdMrC3Qjk/mqdefault.jpg",
-        "views": 29,
-        "likes": -1,
-        "comments": 0,
-        "minutes": 2,
-        "subsGained": 0,
-        "avgDuration": 15
+        "avgDuration": 113
       },
       {
         "id": "8bvF8CH5TMI",
         "title": "Caminho, 86 - Oração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/8bvF8CH5TMI/mqdefault.jpg",
-        "views": 27,
+        "views": 28,
         "likes": 0,
         "comments": 0,
         "minutes": 2,
@@ -4007,15 +4041,26 @@
         "avgDuration": 11
       },
       {
+        "id": "yzMdMrC3Qjk",
+        "title": "Caminho 135 — Santa Pureza | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/yzMdMrC3Qjk/mqdefault.jpg",
+        "views": 24,
+        "likes": -2,
+        "comments": 0,
+        "minutes": 1,
+        "subsGained": 0,
+        "avgDuration": 10
+      },
+      {
         "id": "zzwtHIdRT4A",
         "title": "Caminho 129 - Santa Pureza - Sao Josemaria Escriva",
         "thumb": "https://i.ytimg.com/vi/zzwtHIdRT4A/mqdefault.jpg",
-        "views": 24,
+        "views": 21,
         "likes": 0,
         "comments": 0,
         "minutes": 0,
         "subsGained": 0,
-        "avgDuration": 6
+        "avgDuration": 5
       },
       {
         "id": "P_wJXOwhhdM",
@@ -4029,15 +4074,37 @@
         "avgDuration": 8
       },
       {
+        "id": "oJSjV_1pqw0",
+        "title": "Coração — Ponto 157 | Caminho de São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/oJSjV_1pqw0/mqdefault.jpg",
+        "views": 20,
+        "likes": 1,
+        "comments": 0,
+        "minutes": 0,
+        "subsGained": 0,
+        "avgDuration": 7
+      },
+      {
         "id": "O-ysnW5asd8",
         "title": "Caminho, 73 - Direção Espiritual | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/O-ysnW5asd8/mqdefault.jpg",
-        "views": 19,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "minutes": 1,
         "subsGained": 0,
         "avgDuration": 13
+      },
+      {
+        "id": "VOZW4M3c4JM",
+        "title": "Coração — Ponto 156 | Caminho de São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/VOZW4M3c4JM/mqdefault.jpg",
+        "views": 17,
+        "likes": 0,
+        "comments": 0,
+        "minutes": 1,
+        "subsGained": 0,
+        "avgDuration": 9
       },
       {
         "id": "YPVIAxfb0m4",
@@ -4051,26 +4118,15 @@
         "avgDuration": 13
       },
       {
-        "id": "oJSjV_1pqw0",
-        "title": "Coração — Ponto 157 | Caminho de São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/oJSjV_1pqw0/mqdefault.jpg",
-        "views": 17,
+        "id": "NW_VDiYDzmo",
+        "title": "Coração — Ponto 147 | Caminho de São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/NW_VDiYDzmo/mqdefault.jpg",
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "minutes": 0,
         "subsGained": 0,
         "avgDuration": 5
-      },
-      {
-        "id": "VOZW4M3c4JM",
-        "title": "Coração — Ponto 156 | Caminho de São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/VOZW4M3c4JM/mqdefault.jpg",
-        "views": 16,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 9
       },
       {
         "id": "YjWuSJNFRPw",
@@ -4104,37 +4160,17 @@
         "minutes": 19,
         "subsGained": 0,
         "avgDuration": 162
-      },
-      {
-        "id": "NW_VDiYDzmo",
-        "title": "Coração — Ponto 147 | Caminho de São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/NW_VDiYDzmo/mqdefault.jpg",
-        "views": 14,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 0,
-        "subsGained": 0,
-        "avgDuration": 5
-      },
-      {
-        "id": "Bsrstg6zzFs",
-        "title": "Caminho, 85 - Oração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/Bsrstg6zzFs/mqdefault.jpg",
-        "views": 13,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 17
       }
     ]
   },
   "videoDaily": {
-    "7RGfTpN1Vtc": [
+    "pmkA8oRPrsM": [
       [
-        5,
-        "20261113"
-      ],
+        452,
+        "20261210"
+      ]
+    ],
+    "7RGfTpN1Vtc": [
       [
         8,
         "20261114"
@@ -4238,6 +4274,10 @@
       [
         5,
         "20261209"
+      ],
+      [
+        4,
+        "20261210"
       ]
     ],
     "hTyGpYeHM0A": [
@@ -4328,116 +4368,10 @@
       [
         0,
         "20261209"
-      ]
-    ],
-    "yzMdMrC3Qjk": [
-      [
-        5,
-        "20261113"
       ],
       [
         2,
-        "20261114"
-      ],
-      [
-        3,
-        "20261115"
-      ],
-      [
-        1,
-        "20261116"
-      ],
-      [
-        1,
-        "20261117"
-      ],
-      [
-        0,
-        "20261118"
-      ],
-      [
-        0,
-        "20261119"
-      ],
-      [
-        0,
-        "20261120"
-      ],
-      [
-        0,
-        "20261121"
-      ],
-      [
-        1,
-        "20261122"
-      ],
-      [
-        1,
-        "20261123"
-      ],
-      [
-        0,
-        "20261124"
-      ],
-      [
-        0,
-        "20261125"
-      ],
-      [
-        0,
-        "20261126"
-      ],
-      [
-        0,
-        "20261127"
-      ],
-      [
-        5,
-        "20261128"
-      ],
-      [
-        0,
-        "20261129"
-      ],
-      [
-        0,
-        "20261130"
-      ],
-      [
-        0,
-        "20261201"
-      ],
-      [
-        1,
-        "20261202"
-      ],
-      [
-        0,
-        "20261203"
-      ],
-      [
-        4,
-        "20261204"
-      ],
-      [
-        5,
-        "20261205"
-      ],
-      [
-        0,
-        "20261206"
-      ],
-      [
-        0,
-        "20261207"
-      ],
-      [
-        0,
-        "20261208"
-      ],
-      [
-        0,
-        "20261209"
+        "20261210"
       ]
     ],
     "8bvF8CH5TMI": [
@@ -4540,17 +4474,123 @@
       [
         1,
         "20261209"
+      ],
+      [
+        1,
+        "20261210"
       ]
     ],
-    "zzwtHIdRT4A": [
+    "yzMdMrC3Qjk": [
+      [
+        2,
+        "20261114"
+      ],
       [
         3,
-        "20261113"
+        "20261115"
+      ],
+      [
+        1,
+        "20261116"
+      ],
+      [
+        1,
+        "20261117"
       ],
       [
         0,
-        "20261114"
+        "20261118"
       ],
+      [
+        0,
+        "20261119"
+      ],
+      [
+        0,
+        "20261120"
+      ],
+      [
+        0,
+        "20261121"
+      ],
+      [
+        1,
+        "20261122"
+      ],
+      [
+        1,
+        "20261123"
+      ],
+      [
+        0,
+        "20261124"
+      ],
+      [
+        0,
+        "20261125"
+      ],
+      [
+        0,
+        "20261126"
+      ],
+      [
+        0,
+        "20261127"
+      ],
+      [
+        5,
+        "20261128"
+      ],
+      [
+        0,
+        "20261129"
+      ],
+      [
+        0,
+        "20261130"
+      ],
+      [
+        0,
+        "20261201"
+      ],
+      [
+        1,
+        "20261202"
+      ],
+      [
+        0,
+        "20261203"
+      ],
+      [
+        4,
+        "20261204"
+      ],
+      [
+        5,
+        "20261205"
+      ],
+      [
+        0,
+        "20261206"
+      ],
+      [
+        0,
+        "20261207"
+      ],
+      [
+        0,
+        "20261208"
+      ],
+      [
+        0,
+        "20261209"
+      ],
+      [
+        0,
+        "20261210"
+      ]
+    ],
+    "zzwtHIdRT4A": [
       [
         1,
         "20261115"
@@ -4650,100 +4690,10 @@
       [
         0,
         "20261209"
-      ]
-    ],
-    "P_wJXOwhhdM": [
-      [
-        2,
-        "20261117"
       ],
       [
         0,
-        "20261118"
-      ],
-      [
-        1,
-        "20261119"
-      ],
-      [
-        0,
-        "20261120"
-      ],
-      [
-        0,
-        "20261121"
-      ],
-      [
-        0,
-        "20261122"
-      ],
-      [
-        1,
-        "20261123"
-      ],
-      [
-        4,
-        "20261124"
-      ],
-      [
-        0,
-        "20261125"
-      ],
-      [
-        1,
-        "20261126"
-      ],
-      [
-        0,
-        "20261127"
-      ],
-      [
-        2,
-        "20261128"
-      ],
-      [
-        0,
-        "20261129"
-      ],
-      [
-        0,
-        "20261130"
-      ],
-      [
-        2,
-        "20261201"
-      ],
-      [
-        0,
-        "20261202"
-      ],
-      [
-        0,
-        "20261203"
-      ],
-      [
-        1,
-        "20261204"
-      ],
-      [
-        2,
-        "20261205"
-      ],
-      [
-        1,
-        "20261206"
-      ],
-      [
-        0,
-        "20261207"
-      ],
-      [
-        2,
-        "20261208"
-      ],
-      [
-        1,
-        "20261209"
+        "20261210"
       ]
     ]
   },
@@ -4751,7 +4701,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-12T18:51:50.708Z",
+      "generatedAt": "2026-12-13T07:47:57.578Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4761,7 +4711,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-12T18:51:50.708Z",
+      "generatedAt": "2026-12-13T07:47:57.578Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4771,16 +4721,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-12",
-      "subscribers": 854,
+      "asOf": "2026-12-13",
+      "subscribers": 852,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 701,
-      "shortsViews90d": 25480
+      "shortsViews90d": 25291
     },
     "1.2": {
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
@@ -5209,6 +5159,10 @@
           [
             "177.0",
             "20261211"
+          ],
+          [
+            "177.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -5635,6 +5589,10 @@
           [
             "34.0",
             "20261211"
+          ],
+          [
+            "34.0",
+            "20261212"
           ]
         ],
         "youtube": [
@@ -6065,6 +6023,10 @@
           [
             "852.0",
             "20261212"
+          ],
+          [
+            "852.0",
+            "20261213"
           ]
         ]
       },
@@ -6479,6 +6441,10 @@
           [
             "28.0",
             "20261211"
+          ],
+          [
+            "28.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -6643,7 +6609,7 @@
             "20261206"
           ],
           [
-            "52.0",
+            "53.0",
             "20261207"
           ],
           [
@@ -6661,6 +6627,10 @@
           [
             "55.0",
             "20261211"
+          ],
+          [
+            "55.0",
+            "20261212"
           ]
         ]
       },
@@ -7069,6 +7039,10 @@
           [
             "2.0",
             "20261211"
+          ],
+          [
+            "2.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -7111,6 +7085,10 @@
           [
             "3.0",
             "20261211"
+          ],
+          [
+            "3.0",
+            "20261212"
           ]
         ]
       },
@@ -7509,6 +7487,10 @@
           [
             "757.0",
             "20261211"
+          ],
+          [
+            "762.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -7553,7 +7535,7 @@
             "20261206"
           ],
           [
-            "13.0",
+            "14.0",
             "20261207"
           ],
           [
@@ -7571,6 +7553,10 @@
           [
             "19.0",
             "20261211"
+          ],
+          [
+            "19.0",
+            "20261212"
           ]
         ]
       },
@@ -7591,6 +7577,10 @@
           [
             "2.0",
             "20261212"
+          ],
+          [
+            "2.0",
+            "20261213"
           ]
         ]
       },
@@ -7747,6 +7737,10 @@
           [
             "8.0",
             "20261211"
+          ],
+          [
+            "8.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -7905,6 +7899,10 @@
           [
             "29.0",
             "20261211"
+          ],
+          [
+            "29.0",
+            "20261212"
           ]
         ]
       },
@@ -8057,6 +8055,10 @@
           [
             "91.0",
             "20261211"
+          ],
+          [
+            "92.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -8211,6 +8213,10 @@
           [
             "29.0",
             "20261211"
+          ],
+          [
+            "29.0",
+            "20261212"
           ]
         ]
       },
@@ -8365,6 +8371,10 @@
           [
             "29.0",
             "20261211"
+          ],
+          [
+            "29.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -8519,6 +8529,10 @@
           [
             "75.0",
             "20261211"
+          ],
+          [
+            "75.0",
+            "20261212"
           ]
         ],
         "youtube": [
@@ -8673,6 +8687,10 @@
           [
             "1.0",
             "20261212"
+          ],
+          [
+            "1.0",
+            "20261213"
           ]
         ]
       },
@@ -8817,6 +8835,10 @@
           [
             "1.0",
             "20261211"
+          ],
+          [
+            "1.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -8943,6 +8965,10 @@
           [
             "3.0",
             "20261211"
+          ],
+          [
+            "3.0",
+            "20261212"
           ]
         ]
       },
@@ -9095,6 +9121,10 @@
           [
             "243.0",
             "20261212"
+          ],
+          [
+            "243.0",
+            "20261213"
           ]
         ]
       },
@@ -9235,6 +9265,10 @@
           [
             "1.0",
             "20261211"
+          ],
+          [
+            "1.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -9323,7 +9357,7 @@
             "20261206"
           ],
           [
-            "1.0",
+            "2.0",
             "20261207"
           ],
           [
@@ -9341,6 +9375,10 @@
           [
             "1.0",
             "20261211"
+          ],
+          [
+            "2.0",
+            "20261212"
           ]
         ]
       },
@@ -9477,6 +9515,10 @@
           [
             "10.0",
             "20261211"
+          ],
+          [
+            "11.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -9891,6 +9933,10 @@
           [
             "6.0",
             "20261211"
+          ],
+          [
+            "6.0",
+            "20261212"
           ]
         ],
         "youtube": [
@@ -10029,6 +10075,10 @@
           [
             "10.0",
             "20261212"
+          ],
+          [
+            "10.0",
+            "20261213"
           ]
         ]
       },
@@ -10127,6 +10177,10 @@
           [
             "13.0",
             "20261211"
+          ],
+          [
+            "13.0",
+            "20261212"
           ]
         ],
         "facebook": [
@@ -10193,6 +10247,10 @@
           [
             "5.0",
             "20261211"
+          ],
+          [
+            "6.0",
+            "20261212"
           ]
         ]
       },
@@ -10243,6 +10301,10 @@
           [
             "1.0",
             "20261211"
+          ],
+          [
+            "1.0",
+            "20261212"
           ]
         ],
         "youtube": [
@@ -10321,6 +10383,10 @@
           [
             "35.0",
             "20261212"
+          ],
+          [
+            "42.0",
+            "20261213"
           ]
         ]
       },
@@ -10343,6 +10409,10 @@
           [
             "1.0",
             "20261212"
+          ],
+          [
+            "1.0",
+            "20261213"
           ]
         ]
       },
