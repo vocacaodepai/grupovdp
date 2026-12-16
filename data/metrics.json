@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:40:10.541Z",
+  "generatedAt": "2026-12-16T14:53:27.411Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3497,7 +3497,7 @@
         "20261215"
       ],
       [
-        "864",
+        "866",
         "20261216"
       ]
     ],
@@ -3974,11 +3974,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 2831
+          "views": 2808
         },
         {
           "label": "Busca no YouTube",
-          "views": 679
+          "views": 681
         },
         {
           "label": "Inscritos (feed)",
@@ -3986,11 +3986,11 @@
         },
         {
           "label": "Página do canal",
-          "views": 50
+          "views": 52
         },
         {
           "label": "Notificações",
-          "views": 47
+          "views": 48
         },
         {
           "label": "Vídeos relacionados",
@@ -3998,7 +3998,7 @@
         },
         {
           "label": "Outra página do YouTube",
-          "views": 15
+          "views": 14
         },
         {
           "label": "Outro",
@@ -4056,7 +4056,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 3322
+          "views": 3304
         },
         {
           "label": "Computador",
@@ -4068,17 +4068,17 @@
         },
         {
           "label": "Tablet",
-          "views": 71
+          "views": 70
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 3283
+          "views": 3265
         },
         {
           "label": "Página de exibição",
-          "views": 441
+          "views": 440
         },
         {
           "label": "Explorar/Início",
@@ -4088,11 +4088,11 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 3628
+          "views": 3608
         },
         {
           "label": "Inscritos",
-          "views": 176
+          "views": 177
         }
       ]
     }
@@ -4536,7 +4536,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-16T03:40:10.589Z",
+      "generatedAt": "2026-12-16T14:53:27.449Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4546,7 +4546,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-16T03:40:10.589Z",
+      "generatedAt": "2026-12-16T14:53:27.449Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4557,7 +4557,7 @@
   "monetization": {
     "2.2": {
       "asOf": "2026-12-16",
-      "subscribers": 864,
+      "subscribers": 866,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
