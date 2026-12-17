@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:28:08.805Z",
+  "generatedAt": "2026-12-17T02:43:10.417Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -349,6 +349,10 @@
       [
         "8",
         "20261216"
+      ],
+      [
+        "8",
+        "20261217"
       ]
     ],
     "2.1": [
@@ -3499,6 +3503,10 @@
       [
         "866",
         "20261216"
+      ],
+      [
+        "866",
+        "20261217"
       ]
     ],
     "3.2": [
@@ -3670,17 +3678,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        39,
-        1,
-        8,
-        0,
-        0,
-        -1,
-        0,
-        0,
-        "20261117"
-      ],
       [
         53,
         55,
@@ -3985,11 +3982,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 3739
+          "views": 3736
         },
         {
           "label": "Busca no YouTube",
-          "views": 770
+          "views": 734
         },
         {
           "label": "Inscritos (feed)",
@@ -4067,15 +4064,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 4242
+          "views": 4206
         },
         {
           "label": "Computador",
-          "views": 262
+          "views": 261
         },
         {
           "label": "TV",
-          "views": 247
+          "views": 245
         },
         {
           "label": "Tablet",
@@ -4085,11 +4082,11 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 4256
+          "views": 4242
         },
         {
           "label": "Página de exibição",
-          "views": 489
+          "views": 464
         },
         {
           "label": "Explorar/Início",
@@ -4099,7 +4096,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 4630
+          "views": 4591
         },
         {
           "label": "Inscritos",
@@ -4169,7 +4166,7 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 152,
+        "views": 151,
         "likes": 8,
         "comments": 0,
         "minutes": 72,
@@ -4188,17 +4185,6 @@
         "avgDuration": 138
       },
       {
-        "id": "P_wJXOwhhdM",
-        "title": "Caminho, 80 - Direção Espiritual | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/P_wJXOwhhdM/mqdefault.jpg",
-        "views": 24,
-        "likes": 0,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 8
-      },
-      {
         "id": "8bvF8CH5TMI",
         "title": "Caminho, 86 - Oração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/8bvF8CH5TMI/mqdefault.jpg",
@@ -4208,6 +4194,17 @@
         "minutes": 2,
         "subsGained": 0,
         "avgDuration": 11
+      },
+      {
+        "id": "P_wJXOwhhdM",
+        "title": "Caminho, 80 - Direção Espiritual | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/P_wJXOwhhdM/mqdefault.jpg",
+        "views": 22,
+        "likes": 0,
+        "comments": 0,
+        "minutes": 1,
+        "subsGained": 0,
+        "avgDuration": 8
       },
       {
         "id": "zzwtHIdRT4A",
@@ -4224,23 +4221,12 @@
         "id": "VOZW4M3c4JM",
         "title": "Coração — Ponto 156 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/VOZW4M3c4JM/mqdefault.jpg",
-        "views": 19,
+        "views": 18,
         "likes": 1,
         "comments": 0,
         "minutes": 1,
         "subsGained": 0,
         "avgDuration": 9
-      },
-      {
-        "id": "yzMdMrC3Qjk",
-        "title": "Caminho 135 — Santa Pureza | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/yzMdMrC3Qjk/mqdefault.jpg",
-        "views": 18,
-        "likes": -1,
-        "comments": 0,
-        "minutes": 1,
-        "subsGained": 0,
-        "avgDuration": 10
       },
       {
         "id": "MXbrNNWpW3M",
@@ -4254,10 +4240,21 @@
         "avgDuration": 6
       },
       {
+        "id": "yzMdMrC3Qjk",
+        "title": "Caminho 135 — Santa Pureza | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/yzMdMrC3Qjk/mqdefault.jpg",
+        "views": 17,
+        "likes": -1,
+        "comments": 0,
+        "minutes": 1,
+        "subsGained": 0,
+        "avgDuration": 11
+      },
+      {
         "id": "oJSjV_1pqw0",
         "title": "Coração — Ponto 157 | Caminho de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/oJSjV_1pqw0/mqdefault.jpg",
-        "views": 17,
+        "views": 16,
         "likes": 2,
         "comments": 0,
         "minutes": 0,
@@ -4265,15 +4262,15 @@
         "avgDuration": 5
       },
       {
-        "id": "Km4kqyeLWiM",
-        "title": "Caminho 131 - Santa Pureza - Sao Josemaria Escriva",
-        "thumb": "https://i.ytimg.com/vi/Km4kqyeLWiM/mqdefault.jpg",
+        "id": "KnTr-LDA8J0",
+        "title": "VIDA DE FÉ (Parte 2) | SÃO JOSEMARIA ESCRIVÁ",
+        "thumb": "https://i.ytimg.com/vi/KnTr-LDA8J0/mqdefault.jpg",
         "views": 14,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "minutes": 2,
+        "minutes": 19,
         "subsGained": 0,
-        "avgDuration": 21
+        "avgDuration": 162
       }
     ]
   },
@@ -4349,10 +4346,6 @@
       ]
     ],
     "7RGfTpN1Vtc": [
-      [
-        1,
-        "20261117"
-      ],
       [
         9,
         "20261118"
@@ -4467,7 +4460,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-16T22:28:08.857Z",
+      "generatedAt": "2026-12-17T02:43:10.459Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4477,7 +4470,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-16T22:28:08.857Z",
+      "generatedAt": "2026-12-17T02:43:10.459Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4487,16 +4480,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "subscribers": 866,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 702,
-      "shortsViews90d": 28066
+      "shortsViews90d": 27952
     },
     "1.2": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
