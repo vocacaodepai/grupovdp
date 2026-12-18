@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:46:24.345Z",
+  "generatedAt": "2026-12-18T15:25:12.373Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4401,7 +4401,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-18T08:46:24.385Z",
+      "generatedAt": "2026-12-18T15:25:12.413Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4411,7 +4411,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-18T08:46:24.385Z",
+      "generatedAt": "2026-12-18T15:25:12.413Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4427,7 +4427,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 704,
-      "shortsViews90d": 28266
+      "shortsViews90d": 28251
     },
     "1.2": {
       "asOf": "2026-12-18",
