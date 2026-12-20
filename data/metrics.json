@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:47:46.304Z",
+  "generatedAt": "2026-12-20T10:28:02.244Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4225,7 +4225,7 @@
         "id": "tk89lVQSWX0",
         "title": "Caminho 167 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/tk89lVQSWX0/mqdefault.jpg",
-        "views": 250,
+        "views": 247,
         "likes": 17,
         "comments": 0,
         "minutes": 15,
@@ -4453,7 +4453,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-20T04:47:46.348Z",
+      "generatedAt": "2026-12-20T10:28:02.292Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4463,7 +4463,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-20T04:47:46.348Z",
+      "generatedAt": "2026-12-20T10:28:02.292Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4479,7 +4479,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 706,
-      "shortsViews90d": 28395
+      "shortsViews90d": 28381
     },
     "1.2": {
       "asOf": "2026-12-20",
