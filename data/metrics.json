@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:37:25.562Z",
+  "generatedAt": "2026-12-21T07:53:14.526Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4019,7 +4019,7 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 5880
+          "views": 5871
         },
         {
           "label": "Busca no YouTube",
@@ -4043,7 +4043,7 @@
         },
         {
           "label": "Outra página do YouTube",
-          "views": 26
+          "views": 25
         },
         {
           "label": "Link externo",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 6508
+          "views": 6498
         },
         {
           "label": "Computador",
@@ -4119,21 +4119,21 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 6551
+          "views": 6541
         },
         {
           "label": "Página de exibição",
-          "views": 608
+          "views": 607
         },
         {
           "label": "Explorar/Início",
-          "views": 158
+          "views": 159
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 6962
+          "views": 6952
         },
         {
           "label": "Inscritos",
@@ -4473,7 +4473,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-21T01:37:25.604Z",
+      "generatedAt": "2026-12-21T07:53:14.570Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4483,7 +4483,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-21T01:37:25.604Z",
+      "generatedAt": "2026-12-21T07:53:14.570Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4975,6 +4975,10 @@
           [
             "870.0",
             "20261220"
+          ],
+          [
+            "869.0",
+            "20261221"
           ]
         ]
       },
@@ -5070,6 +5074,10 @@
           [
             "6.0",
             "20261220"
+          ],
+          [
+            "6.0",
+            "20261221"
           ]
         ]
       },
@@ -5127,6 +5135,10 @@
           [
             "2.0",
             "20261220"
+          ],
+          [
+            "2.0",
+            "20261221"
           ]
         ]
       },
@@ -5331,6 +5343,10 @@
           [
             "1.0",
             "20261220"
+          ],
+          [
+            "1.0",
+            "20261221"
           ]
         ]
       },
@@ -5363,6 +5379,10 @@
           [
             "2.0",
             "20261220"
+          ],
+          [
+            "2.0",
+            "20261221"
           ]
         ]
       },
@@ -5547,6 +5567,10 @@
           [
             "243.0",
             "20261220"
+          ],
+          [
+            "244.0",
+            "20261221"
           ]
         ]
       },
@@ -5730,6 +5754,10 @@
           [
             "13.0",
             "20261220"
+          ],
+          [
+            "13.0",
+            "20261221"
           ]
         ]
       },
@@ -5892,6 +5920,10 @@
           [
             "2.0",
             "20261220"
+          ],
+          [
+            "3.0",
+            "20261221"
           ]
         ]
       },
@@ -6008,6 +6040,10 @@
           [
             "51.0",
             "20261220"
+          ],
+          [
+            "52.0",
+            "20261221"
           ]
         ]
       },
@@ -6060,6 +6096,10 @@
           [
             "2.0",
             "20261220"
+          ],
+          [
+            "2.0",
+            "20261221"
           ]
         ]
       },
