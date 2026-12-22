@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:21:03.961Z",
+  "generatedAt": "2026-12-22T11:52:08.628Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4019,11 +4019,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 6409
+          "views": 6388
         },
         {
           "label": "Busca no YouTube",
-          "views": 886
+          "views": 889
         },
         {
           "label": "Inscritos (feed)",
@@ -4035,7 +4035,7 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 109
+          "views": 108
         },
         {
           "label": "Página do canal",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 7038
+          "views": 7020
         },
         {
           "label": "TV",
@@ -4113,27 +4113,27 @@
         },
         {
           "label": "Tablet",
-          "views": 145
+          "views": 144
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 7116
+          "views": 7097
         },
         {
           "label": "Página de exibição",
-          "views": 623
+          "views": 621
         },
         {
           "label": "Explorar/Início",
-          "views": 162
+          "views": 164
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 7516
+          "views": 7497
         },
         {
           "label": "Inscritos",
@@ -4497,7 +4497,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-22T04:21:03.998Z",
+      "generatedAt": "2026-12-22T11:52:08.678Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4507,7 +4507,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-22T04:21:03.998Z",
+      "generatedAt": "2026-12-22T11:52:08.678Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
