@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:52:08.628Z",
+  "generatedAt": "2026-12-22T18:30:02.809Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3538,7 +3538,7 @@
         "20261221"
       ],
       [
-        "871",
+        "873",
         "20261222"
       ]
     ],
@@ -3991,8 +3991,8 @@
         "20261217"
       ],
       [
-        1228,
-        321,
+        1209,
+        320,
         79,
         2,
         0,
@@ -4497,7 +4497,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-22T11:52:08.678Z",
+      "generatedAt": "2026-12-22T18:30:02.858Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4507,7 +4507,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-22T11:52:08.678Z",
+      "generatedAt": "2026-12-22T18:30:02.858Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4518,7 +4518,7 @@
   "monetization": {
     "2.2": {
       "asOf": "2026-12-22",
-      "subscribers": 871,
+      "subscribers": 873,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
