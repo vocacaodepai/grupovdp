@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:29:04.462Z",
+  "generatedAt": "2026-12-23T03:33:52.317Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260924"
-      ],
       [
         "7",
         "20260925"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261222"
+      ],
+      [
+        "8",
+        "20261223"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "750",
-        "20260924"
-      ],
-      [
         "755",
         "20260925"
       ],
@@ -3540,6 +3536,10 @@
       [
         "873",
         "20261222"
+      ],
+      [
+        "873",
+        "20261223"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        48,
-        20,
-        79,
-        1,
-        0,
-        2,
-        0,
-        4,
-        "20261123"
-      ],
       [
         42,
         26,
@@ -4030,15 +4019,15 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 6685
+          "views": 6684
         },
         {
           "label": "Busca no YouTube",
-          "views": 925
+          "views": 902
         },
         {
           "label": "Inscritos (feed)",
-          "views": 294
+          "views": 275
         },
         {
           "label": "Notificações",
@@ -4046,7 +4035,7 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 117
+          "views": 112
         },
         {
           "label": "Página do canal",
@@ -4112,39 +4101,39 @@
       "device": [
         {
           "label": "Celular",
-          "views": 7378
-        },
-        {
-          "label": "Computador",
-          "views": 374
+          "views": 7336
         },
         {
           "label": "TV",
-          "views": 373
+          "views": 372
+        },
+        {
+          "label": "Computador",
+          "views": 371
         },
         {
           "label": "Tablet",
-          "views": 152
+          "views": 150
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 7436
+          "views": 7421
         },
         {
           "label": "Página de exibição",
-          "views": 653
+          "views": 632
         },
         {
           "label": "Explorar/Início",
-          "views": 188
+          "views": 176
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 7854
+          "views": 7806
         },
         {
           "label": "Inscritos",
@@ -4159,7 +4148,7 @@
         "id": "6eZxbqs2k5A",
         "title": "Caminho 170 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/6eZxbqs2k5A/mqdefault.jpg",
-        "views": 1211,
+        "views": 1192,
         "likes": 23,
         "comments": 2,
         "minutes": 48,
@@ -4280,18 +4269,18 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 154,
-        "likes": 8,
+        "views": 141,
+        "likes": 7,
         "comments": 0,
-        "minutes": 74,
+        "minutes": 59,
         "subsGained": 1,
-        "avgDuration": 90
+        "avgDuration": 78
       },
       {
         "id": "qdwX-tHxtoE",
         "title": "Para que todos se salvem | Amigos de Deus (capítulo completo) | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/qdwX-tHxtoE/mqdefault.jpg",
-        "views": 122,
+        "views": 123,
         "likes": 5,
         "comments": 2,
         "minutes": 253,
@@ -4302,18 +4291,18 @@
         "id": "hTyGpYeHM0A",
         "title": "VIDA DE FÉ (Parte 1) | SÃO JOSEMARIA ESCRIVÁ",
         "thumb": "https://i.ytimg.com/vi/hTyGpYeHM0A/mqdefault.jpg",
-        "views": 83,
-        "likes": 6,
+        "views": 69,
+        "likes": 5,
         "comments": 0,
-        "minutes": 88,
+        "minutes": 84,
         "subsGained": 1,
-        "avgDuration": 126
+        "avgDuration": 134
       },
       {
         "id": "OAjS2ckG4V0",
         "title": "Mãe de Deus, Mãe nossa | Amigos de Deus (capítulo completo) | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/OAjS2ckG4V0/mqdefault.jpg",
-        "views": 64,
+        "views": 63,
         "likes": 7,
         "comments": 1,
         "minutes": 245,
@@ -4325,7 +4314,7 @@
   "videoDaily": {
     "6eZxbqs2k5A": [
       [
-        1064,
+        1045,
         "20261218"
       ],
       [
@@ -4532,7 +4521,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-22T23:29:04.507Z",
+      "generatedAt": "2026-12-23T03:33:52.367Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4542,7 +4531,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-22T23:29:04.507Z",
+      "generatedAt": "2026-12-23T03:33:52.367Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4552,16 +4541,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "subscribers": 873,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 711,
-      "shortsViews90d": 28716
+      "shortsViews90d": 28050
     },
     "1.2": {
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
@@ -5042,6 +5031,10 @@
           [
             "871.0",
             "20261222"
+          ],
+          [
+            "873.0",
+            "20261223"
           ]
         ]
       },
@@ -5145,6 +5138,10 @@
           [
             "7.0",
             "20261222"
+          ],
+          [
+            "7.0",
+            "20261223"
           ]
         ]
       },
@@ -5210,6 +5207,10 @@
           [
             "2.0",
             "20261222"
+          ],
+          [
+            "2.0",
+            "20261223"
           ]
         ]
       },
