@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:38:34.169Z",
+  "generatedAt": "2026-12-23T22:12:26.267Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3538,7 +3538,7 @@
         "20261222"
       ],
       [
-        "873",
+        "874",
         "20261223"
       ]
     ],
@@ -3991,7 +3991,7 @@
         "20261218"
       ],
       [
-        621,
+        612,
         36,
         16,
         3,
@@ -4011,6 +4011,17 @@
         0,
         1,
         "20261220"
+      ],
+      [
+        1036,
+        172,
+        51,
+        3,
+        1,
+        13,
+        0,
+        1,
+        "20261221"
       ]
     ]
   },
@@ -4019,35 +4030,35 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 6674
+          "views": 7595
         },
         {
           "label": "Busca no YouTube",
-          "views": 903
+          "views": 970
         },
         {
           "label": "Inscritos (feed)",
-          "views": 275
+          "views": 290
         },
         {
           "label": "Notificações",
-          "views": 135
+          "views": 138
         },
         {
           "label": "Vídeos relacionados",
-          "views": 112
+          "views": 121
         },
         {
           "label": "Página do canal",
-          "views": 58
+          "views": 64
         },
         {
           "label": "Outra página do YouTube",
-          "views": 27
+          "views": 32
         },
         {
           "label": "Link externo",
-          "views": 9
+          "views": 16
         }
       ]
     }
@@ -4057,41 +4068,41 @@
       "ageGender": [
         {
           "label": "65+ · Mulheres",
-          "pct": 35.4
+          "pct": 33.7
         },
         {
           "label": "65+ · Homens",
-          "pct": 30
+          "pct": 30.1
         },
         {
           "label": "55-64 · Homens",
-          "pct": 10.6
-        },
-        {
-          "label": "55-64 · Mulheres",
-          "pct": 6.4
+          "pct": 9.2
         },
         {
           "label": "45-54 · Homens",
-          "pct": 5.4
+          "pct": 8.4
+        },
+        {
+          "label": "55-64 · Mulheres",
+          "pct": 5.5
+        },
+        {
+          "label": "45-54 · Mulheres",
+          "pct": 4.1
         },
         {
           "label": "35-44 · Mulheres",
-          "pct": 3.2
+          "pct": 2.8
         },
         {
           "label": "35-44 · Homens",
-          "pct": 3
-        },
-        {
-          "label": "13-17 · Mulheres",
-          "pct": 2.1
+          "pct": 2.6
         }
       ],
       "countries": [
         {
           "label": "Brasil",
-          "views": 6076
+          "views": 6985
         },
         {
           "label": "Portugal",
@@ -4101,43 +4112,43 @@
       "device": [
         {
           "label": "Celular",
-          "views": 7328
-        },
-        {
-          "label": "TV",
-          "views": 372
+          "views": 8241
         },
         {
           "label": "Computador",
-          "views": 371
+          "views": 427
+        },
+        {
+          "label": "TV",
+          "views": 421
         },
         {
           "label": "Tablet",
-          "views": 149
+          "views": 167
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 7412
+          "views": 8401
         },
         {
           "label": "Página de exibição",
-          "views": 632
+          "views": 668
         },
         {
           "label": "Explorar/Início",
-          "views": 176
+          "views": 187
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 7797
+          "views": 8820
         },
         {
           "label": "Inscritos",
-          "views": 423
+          "views": 436
         }
       ]
     }
@@ -4151,7 +4162,7 @@
         "views": 1192,
         "likes": 23,
         "comments": 2,
-        "minutes": 48,
+        "minutes": 49,
         "subsGained": 0,
         "avgDuration": 10
       },
@@ -4159,7 +4170,7 @@
         "id": "dYj001Wl1Ao",
         "title": "Caminho 163 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/dYj001Wl1Ao/mqdefault.jpg",
-        "views": 1158,
+        "views": 1161,
         "likes": 70,
         "comments": 0,
         "minutes": 89,
@@ -4167,10 +4178,21 @@
         "avgDuration": 13
       },
       {
+        "id": "b5jkuROYAcI",
+        "title": "Caminho 173 — Mortificação | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/b5jkuROYAcI/mqdefault.jpg",
+        "views": 947,
+        "likes": 14,
+        "comments": 0,
+        "minutes": 50,
+        "subsGained": 3,
+        "avgDuration": 13
+      },
+      {
         "id": "h05xNCJubdY",
         "title": "Caminho 166 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/h05xNCJubdY/mqdefault.jpg",
-        "views": 878,
+        "views": 880,
         "likes": 47,
         "comments": 0,
         "minutes": 57,
@@ -4181,10 +4203,10 @@
         "id": "UiP1LwuDLHA",
         "title": "Caminho 165 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/UiP1LwuDLHA/mqdefault.jpg",
-        "views": 873,
+        "views": 875,
         "likes": 52,
         "comments": 0,
-        "minutes": 72,
+        "minutes": 73,
         "subsGained": 3,
         "avgDuration": 17
       },
@@ -4203,10 +4225,10 @@
         "id": "05YeAjCBzno",
         "title": "Caminho 164 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/05YeAjCBzno/mqdefault.jpg",
-        "views": 618,
+        "views": 621,
         "likes": 44,
         "comments": 2,
-        "minutes": 65,
+        "minutes": 66,
         "subsGained": 2,
         "avgDuration": 20
       },
@@ -4214,10 +4236,10 @@
         "id": "Lq_bNxQ_IWc",
         "title": "Caminho 171 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/Lq_bNxQ_IWc/mqdefault.jpg",
-        "views": 425,
+        "views": 428,
         "likes": 8,
         "comments": 0,
-        "minutes": 15,
+        "minutes": 16,
         "subsGained": 2,
         "avgDuration": 9
       },
@@ -4225,7 +4247,7 @@
         "id": "d9kpAchizOA",
         "title": "Caminho 169 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/d9kpAchizOA/mqdefault.jpg",
-        "views": 398,
+        "views": 401,
         "likes": 30,
         "comments": 0,
         "minutes": 43,
@@ -4233,35 +4255,35 @@
         "avgDuration": 25
       },
       {
-        "id": "OPRnP0AUBqY",
-        "title": "Caminho 168 — Coração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/OPRnP0AUBqY/mqdefault.jpg",
-        "views": 322,
-        "likes": 26,
-        "comments": 0,
-        "minutes": 29,
-        "subsGained": 0,
-        "avgDuration": 18
-      },
-      {
         "id": "TUXYp-DTr8g",
         "title": "Caminho 172 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/TUXYp-DTr8g/mqdefault.jpg",
-        "views": 317,
+        "views": 327,
         "likes": 11,
         "comments": 0,
-        "minutes": 10,
+        "minutes": 11,
         "subsGained": 0,
         "avgDuration": 12
+      },
+      {
+        "id": "OPRnP0AUBqY",
+        "title": "Caminho 168 — Coração | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/OPRnP0AUBqY/mqdefault.jpg",
+        "views": 324,
+        "likes": 26,
+        "comments": 0,
+        "minutes": 30,
+        "subsGained": 0,
+        "avgDuration": 18
       },
       {
         "id": "tk89lVQSWX0",
         "title": "Caminho 167 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/tk89lVQSWX0/mqdefault.jpg",
-        "views": 252,
+        "views": 256,
         "likes": 18,
         "comments": 0,
-        "minutes": 15,
+        "minutes": 16,
         "subsGained": 0,
         "avgDuration": 18
       },
@@ -4280,34 +4302,23 @@
         "id": "qdwX-tHxtoE",
         "title": "Para que todos se salvem | Amigos de Deus (capítulo completo) | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/qdwX-tHxtoE/mqdefault.jpg",
-        "views": 123,
+        "views": 127,
         "likes": 5,
         "comments": 2,
-        "minutes": 253,
+        "minutes": 289,
         "subsGained": 0,
-        "avgDuration": 267
-      },
-      {
-        "id": "hTyGpYeHM0A",
-        "title": "VIDA DE FÉ (Parte 1) | SÃO JOSEMARIA ESCRIVÁ",
-        "thumb": "https://i.ytimg.com/vi/hTyGpYeHM0A/mqdefault.jpg",
-        "views": 69,
-        "likes": 5,
-        "comments": 0,
-        "minutes": 84,
-        "subsGained": 1,
-        "avgDuration": 134
+        "avgDuration": 286
       },
       {
         "id": "OAjS2ckG4V0",
         "title": "Mãe de Deus, Mãe nossa | Amigos de Deus (capítulo completo) | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/OAjS2ckG4V0/mqdefault.jpg",
-        "views": 63,
-        "likes": 7,
+        "views": 76,
+        "likes": 8,
         "comments": 1,
-        "minutes": 245,
+        "minutes": 304,
         "subsGained": 2,
-        "avgDuration": 277
+        "avgDuration": 307
       }
     ]
   },
@@ -4318,12 +4329,16 @@
         "20261218"
       ],
       [
-        144,
+        139,
         "20261219"
       ],
       [
         3,
         "20261220"
+      ],
+      [
+        5,
+        "20261221"
       ]
     ],
     "dYj001Wl1Ao": [
@@ -4366,6 +4381,16 @@
       [
         1,
         "20261220"
+      ],
+      [
+        3,
+        "20261221"
+      ]
+    ],
+    "b5jkuROYAcI": [
+      [
+        947,
+        "20261221"
       ]
     ],
     "h05xNCJubdY": [
@@ -4396,6 +4421,10 @@
       [
         2,
         "20261220"
+      ],
+      [
+        2,
+        "20261221"
       ]
     ],
     "UiP1LwuDLHA": [
@@ -4430,6 +4459,10 @@
       [
         1,
         "20261220"
+      ],
+      [
+        2,
+        "20261221"
       ]
     ],
     "pmkA8oRPrsM": [
@@ -4476,44 +4509,10 @@
       [
         1,
         "20261220"
-      ]
-    ],
-    "05YeAjCBzno": [
-      [
-        463,
-        "20261212"
-      ],
-      [
-        95,
-        "20261213"
-      ],
-      [
-        38,
-        "20261214"
-      ],
-      [
-        17,
-        "20261215"
-      ],
-      [
-        4,
-        "20261216"
       ],
       [
         0,
-        "20261217"
-      ],
-      [
-        1,
-        "20261218"
-      ],
-      [
-        0,
-        "20261219"
-      ],
-      [
-        0,
-        "20261220"
+        "20261221"
       ]
     ]
   },
@@ -4521,7 +4520,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-23T17:38:34.205Z",
+      "generatedAt": "2026-12-23T22:12:26.303Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4531,7 +4530,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-23T17:38:34.205Z",
+      "generatedAt": "2026-12-23T22:12:26.303Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4542,12 +4541,12 @@
   "monetization": {
     "2.2": {
       "asOf": "2026-12-23",
-      "subscribers": 873,
+      "subscribers": 874,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
-      "watchHours12m": 711,
-      "shortsViews90d": 28031
+      "watchHours12m": 713,
+      "shortsViews90d": 29044
     },
     "1.2": {
       "asOf": "2026-12-23",
