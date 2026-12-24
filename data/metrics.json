@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:41:08.089Z",
+  "generatedAt": "2026-12-24T16:43:06.280Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3538,7 +3538,7 @@
         "20261223"
       ],
       [
-        "876",
+        "877",
         "20261224"
       ]
     ],
@@ -4019,7 +4019,7 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 7595
+          "views": 7580
         },
         {
           "label": "Busca no YouTube",
@@ -4027,7 +4027,7 @@
         },
         {
           "label": "Inscritos (feed)",
-          "views": 277
+          "views": 276
         },
         {
           "label": "Notificações",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 8212
+          "views": 8198
         },
         {
           "label": "Computador",
@@ -4113,13 +4113,13 @@
         },
         {
           "label": "Tablet",
-          "views": 165
+          "views": 163
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 8389
+          "views": 8374
         },
         {
           "label": "Página de exibição",
@@ -4127,13 +4127,13 @@
         },
         {
           "label": "Explorar/Início",
-          "views": 176
+          "views": 175
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 8781
+          "views": 8765
         },
         {
           "label": "Inscritos",
@@ -4509,7 +4509,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-24T02:41:08.127Z",
+      "generatedAt": "2026-12-24T16:43:06.331Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4519,7 +4519,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-24T02:41:08.127Z",
+      "generatedAt": "2026-12-24T16:43:06.331Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4530,12 +4530,12 @@
   "monetization": {
     "2.2": {
       "asOf": "2026-12-24",
-      "subscribers": 876,
+      "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 713,
-      "shortsViews90d": 27920
+      "shortsViews90d": 27911
     },
     "1.2": {
       "asOf": "2026-12-24",
@@ -5023,6 +5023,10 @@
           [
             "873.0",
             "20261223"
+          ],
+          [
+            "876.0",
+            "20261224"
           ]
         ]
       },
@@ -5130,6 +5134,10 @@
           [
             "7.0",
             "20261223"
+          ],
+          [
+            "7.0",
+            "20261224"
           ]
         ]
       },
@@ -5199,6 +5207,10 @@
           [
             "2.0",
             "20261223"
+          ],
+          [
+            "2.0",
+            "20261224"
           ]
         ]
       },
@@ -5415,6 +5427,10 @@
           [
             "1.0",
             "20261223"
+          ],
+          [
+            "1.0",
+            "20261224"
           ]
         ]
       },
@@ -5459,6 +5475,10 @@
           [
             "2.0",
             "20261223"
+          ],
+          [
+            "4.0",
+            "20261224"
           ]
         ]
       },
@@ -5655,6 +5675,10 @@
           [
             "244.0",
             "20261223"
+          ],
+          [
+            "244.0",
+            "20261224"
           ]
         ]
       },
@@ -5850,12 +5874,14 @@
           [
             "13.0",
             "20261223"
+          ],
+          [
+            "14.0",
+            "20261224"
           ]
         ]
       },
-      "errors": {
-        "threads": "ainda sem dados"
-      }
+      "errors": {}
     },
     "8061259": {
       "label": "Tudo Sobre Pokemon",
@@ -6024,6 +6050,10 @@
           [
             "6.0",
             "20261223"
+          ],
+          [
+            "8.0",
+            "20261224"
           ]
         ]
       },
@@ -6152,6 +6182,10 @@
           [
             "57.0",
             "20261223"
+          ],
+          [
+            "57.0",
+            "20261224"
           ]
         ]
       },
@@ -6216,6 +6250,10 @@
           [
             "2.0",
             "20261223"
+          ],
+          [
+            "2.0",
+            "20261224"
           ]
         ]
       },
