@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:12:26.267Z",
+  "generatedAt": "2026-12-24T02:41:08.089Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260925"
-      ],
       [
         "7",
         "20260926"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261223"
+      ],
+      [
+        "8",
+        "20261224"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "755",
-        "20260925"
-      ],
-      [
         "762",
         "20260926"
       ],
@@ -3540,6 +3536,10 @@
       [
         "874",
         "20261223"
+      ],
+      [
+        "876",
+        "20261224"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        42,
-        26,
-        92,
-        0,
-        0,
-        1,
-        0,
-        1,
-        "20261124"
-      ],
       [
         39,
         33,
@@ -4034,11 +4023,11 @@
         },
         {
           "label": "Busca no YouTube",
-          "views": 970
+          "views": 946
         },
         {
           "label": "Inscritos (feed)",
-          "views": 290
+          "views": 277
         },
         {
           "label": "Notificações",
@@ -4046,7 +4035,7 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 121
+          "views": 116
         },
         {
           "label": "Página do canal",
@@ -4112,43 +4101,43 @@
       "device": [
         {
           "label": "Celular",
-          "views": 8241
+          "views": 8212
         },
         {
           "label": "Computador",
-          "views": 427
-        },
-        {
-          "label": "TV",
           "views": 421
         },
         {
+          "label": "TV",
+          "views": 416
+        },
+        {
           "label": "Tablet",
-          "views": 167
+          "views": 165
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 8401
+          "views": 8389
         },
         {
           "label": "Página de exibição",
-          "views": 668
+          "views": 649
         },
         {
           "label": "Explorar/Início",
-          "views": 187
+          "views": 176
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 8820
+          "views": 8781
         },
         {
           "label": "Inscritos",
-          "views": 436
+          "views": 433
         }
       ]
     }
@@ -4291,12 +4280,12 @@
         "id": "7RGfTpN1Vtc",
         "title": "A História de São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 141,
-        "likes": 7,
+        "views": 132,
+        "likes": 6,
         "comments": 0,
-        "minutes": 59,
+        "minutes": 54,
         "subsGained": 1,
-        "avgDuration": 78
+        "avgDuration": 75
       },
       {
         "id": "qdwX-tHxtoE",
@@ -4520,7 +4509,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-23T22:12:26.303Z",
+      "generatedAt": "2026-12-24T02:41:08.127Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4530,7 +4519,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-23T22:12:26.303Z",
+      "generatedAt": "2026-12-24T02:41:08.127Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4540,16 +4529,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-23",
-      "subscribers": 874,
+      "asOf": "2026-12-24",
+      "subscribers": 876,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 713,
-      "shortsViews90d": 29044
+      "shortsViews90d": 27920
     },
     "1.2": {
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
