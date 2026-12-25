@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-24T21:37:07.166Z",
+  "generatedAt": "2026-12-25T01:47:43.691Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260926"
-      ],
       [
         "7",
         "20260927"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261224"
+      ],
+      [
+        "8",
+        "20261225"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "762",
-        "20260926"
-      ],
-      [
         "769",
         "20260927"
       ],
@@ -3540,6 +3536,10 @@
       [
         "877",
         "20261224"
+      ],
+      [
+        "877",
+        "20261225"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        39,
-        33,
-        110,
-        0,
-        0,
-        1,
-        0,
-        0,
-        "20261125"
-      ],
       [
         68,
         34,
@@ -4030,15 +4019,15 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 7815
+          "views": 7813
         },
         {
           "label": "Busca no YouTube",
-          "views": 1010
+          "views": 986
         },
         {
           "label": "Inscritos (feed)",
-          "views": 285
+          "views": 279
         },
         {
           "label": "Notificações",
@@ -4046,11 +4035,11 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 123
+          "views": 118
         },
         {
           "label": "Página do canal",
-          "views": 65
+          "views": 64
         },
         {
           "label": "Outra página do YouTube",
@@ -4102,7 +4091,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 7209
+          "views": 7196
         },
         {
           "label": "Portugal",
@@ -4112,15 +4101,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 8498
-        },
-        {
-          "label": "Computador",
-          "views": 431
+          "views": 8471
         },
         {
           "label": "TV",
-          "views": 426
+          "views": 424
+        },
+        {
+          "label": "Computador",
+          "views": 421
         },
         {
           "label": "Tablet",
@@ -4130,21 +4119,21 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 8662
+          "views": 8650
         },
         {
           "label": "Página de exibição",
-          "views": 684
+          "views": 659
         },
         {
           "label": "Explorar/Início",
-          "views": 179
+          "views": 177
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 9069
+          "views": 9030
         },
         {
           "label": "Inscritos",
@@ -4255,17 +4244,6 @@
         "avgDuration": 25
       },
       {
-        "id": "TUXYp-DTr8g",
-        "title": "Caminho 172 — Mortificação | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/TUXYp-DTr8g/mqdefault.jpg",
-        "views": 340,
-        "likes": 11,
-        "comments": 0,
-        "minutes": 12,
-        "subsGained": 0,
-        "avgDuration": 11
-      },
-      {
         "id": "OPRnP0AUBqY",
         "title": "Caminho 168 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/OPRnP0AUBqY/mqdefault.jpg",
@@ -4275,6 +4253,17 @@
         "minutes": 30,
         "subsGained": 0,
         "avgDuration": 18
+      },
+      {
+        "id": "TUXYp-DTr8g",
+        "title": "Caminho 172 — Mortificação | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/TUXYp-DTr8g/mqdefault.jpg",
+        "views": 325,
+        "likes": 11,
+        "comments": 0,
+        "minutes": 11,
+        "subsGained": 0,
+        "avgDuration": 11
       },
       {
         "id": "tk89lVQSWX0",
@@ -4299,26 +4288,26 @@
         "avgDuration": 35
       },
       {
-        "id": "7RGfTpN1Vtc",
-        "title": "A História de São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
-        "views": 137,
-        "likes": 6,
-        "comments": 0,
-        "minutes": 60,
-        "subsGained": 2,
-        "avgDuration": 79
-      },
-      {
         "id": "qdwX-tHxtoE",
         "title": "Para que todos se salvem | Amigos de Deus (capítulo completo) | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/qdwX-tHxtoE/mqdefault.jpg",
-        "views": 131,
+        "views": 130,
         "likes": 5,
         "comments": 2,
         "minutes": 293,
         "subsGained": 1,
         "avgDuration": 275
+      },
+      {
+        "id": "7RGfTpN1Vtc",
+        "title": "A História de São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/7RGfTpN1Vtc/mqdefault.jpg",
+        "views": 129,
+        "likes": 5,
+        "comments": 0,
+        "minutes": 52,
+        "subsGained": 2,
+        "avgDuration": 73
       }
     ]
   },
@@ -4544,7 +4533,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-24T21:37:07.207Z",
+      "generatedAt": "2026-12-25T01:47:43.741Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4554,7 +4543,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-24T21:37:07.207Z",
+      "generatedAt": "2026-12-25T01:47:43.741Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4564,16 +4553,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 714,
-      "shortsViews90d": 28225
+      "shortsViews90d": 27372
     },
     "1.2": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
