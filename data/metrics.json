@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:11:53.867Z",
+  "generatedAt": "2026-12-25T15:45:00.056Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4533,7 +4533,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-25T08:11:53.911Z",
+      "generatedAt": "2026-12-25T15:45:00.095Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4543,7 +4543,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-25T08:11:53.911Z",
+      "generatedAt": "2026-12-25T15:45:00.095Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
