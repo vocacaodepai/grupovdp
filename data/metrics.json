@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:55:20.682Z",
+  "generatedAt": "2026-12-26T06:59:25.995Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4019,11 +4019,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 8814
+          "views": 8807
         },
         {
           "label": "Busca no YouTube",
-          "views": 1000
+          "views": 1003
         },
         {
           "label": "Inscritos (feed)",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 9409
+          "views": 9405
         },
         {
           "label": "TV",
@@ -4119,7 +4119,7 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 9646
+          "views": 9642
         },
         {
           "label": "Página de exibição",
@@ -4133,7 +4133,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 10027
+          "views": 10023
         },
         {
           "label": "Inscritos",
@@ -4505,7 +4505,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-26T00:55:20.734Z",
+      "generatedAt": "2026-12-26T06:59:26.038Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4515,7 +4515,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-26T00:55:20.734Z",
+      "generatedAt": "2026-12-26T06:59:26.038Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4531,7 +4531,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 714,
-      "shortsViews90d": 27726
+      "shortsViews90d": 27715
     },
     "1.2": {
       "asOf": "2026-12-26",
@@ -5027,6 +5027,10 @@
           [
             "877.0",
             "20261225"
+          ],
+          [
+            "877.0",
+            "20261226"
           ]
         ]
       },
@@ -5142,6 +5146,10 @@
           [
             "7.0",
             "20261225"
+          ],
+          [
+            "8.0",
+            "20261226"
           ]
         ]
       },
@@ -5219,6 +5227,10 @@
           [
             "2.0",
             "20261225"
+          ],
+          [
+            "2.0",
+            "20261226"
           ]
         ]
       },
@@ -5443,6 +5455,10 @@
           [
             "1.0",
             "20261225"
+          ],
+          [
+            "1.0",
+            "20261226"
           ]
         ]
       },
@@ -5495,6 +5511,10 @@
           [
             "5.0",
             "20261225"
+          ],
+          [
+            "6.0",
+            "20261226"
           ]
         ]
       },
@@ -5699,6 +5719,10 @@
           [
             "244.0",
             "20261225"
+          ],
+          [
+            "244.0",
+            "20261226"
           ]
         ]
       },
@@ -5902,6 +5926,10 @@
           [
             "15.0",
             "20261225"
+          ],
+          [
+            "16.0",
+            "20261226"
           ]
         ]
       },
@@ -6082,6 +6110,10 @@
           [
             "10.0",
             "20261225"
+          ],
+          [
+            "11.0",
+            "20261226"
           ]
         ]
       },
@@ -6218,6 +6250,10 @@
           [
             "58.0",
             "20261225"
+          ],
+          [
+            "58.0",
+            "20261226"
           ]
         ]
       },
@@ -6290,6 +6326,10 @@
           [
             "2.0",
             "20261225"
+          ],
+          [
+            "2.0",
+            "20261226"
           ]
         ]
       },
