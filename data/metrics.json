@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-25T20:55:22.597Z",
+  "generatedAt": "2026-12-26T00:55:20.682Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260927"
-      ],
       [
         "7",
         "20260928"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261225"
+      ],
+      [
+        "8",
+        "20261226"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "769",
-        "20260927"
-      ],
-      [
         "779",
         "20260928"
       ],
@@ -3540,6 +3536,10 @@
       [
         "877",
         "20261225"
+      ],
+      [
+        "877",
+        "20261226"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        68,
-        34,
-        65,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "20261126"
-      ],
       [
         29,
         3,
@@ -4030,15 +4019,15 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 8821
+          "views": 8814
         },
         {
           "label": "Busca no YouTube",
-          "views": 1029
+          "views": 1000
         },
         {
           "label": "Inscritos (feed)",
-          "views": 294
+          "views": 289
         },
         {
           "label": "Notificações",
@@ -4046,11 +4035,11 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 124
+          "views": 123
         },
         {
           "label": "Página do canal",
-          "views": 69
+          "views": 44
         },
         {
           "label": "Outra página do YouTube",
@@ -4102,7 +4091,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 8147
+          "views": 8089
         },
         {
           "label": "Portugal",
@@ -4112,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 9468
+          "views": 9409
         },
         {
           "label": "TV",
@@ -4120,7 +4109,7 @@
         },
         {
           "label": "Computador",
-          "views": 457
+          "views": 448
         },
         {
           "label": "Tablet",
@@ -4130,25 +4119,25 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 9692
+          "views": 9646
         },
         {
           "label": "Página de exibição",
-          "views": 690
+          "views": 669
         },
         {
           "label": "Explorar/Início",
-          "views": 188
+          "views": 187
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 10093
+          "views": 10027
         },
         {
           "label": "Inscritos",
-          "views": 477
+          "views": 475
         }
       ]
     }
@@ -4192,7 +4181,7 @@
         "id": "b5jkuROYAcI",
         "title": "Caminho 173 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/b5jkuROYAcI/mqdefault.jpg",
-        "views": 967,
+        "views": 956,
         "likes": 15,
         "comments": 0,
         "minutes": 55,
@@ -4411,7 +4400,7 @@
     ],
     "b5jkuROYAcI": [
       [
-        947,
+        936,
         "20261221"
       ],
       [
@@ -4516,7 +4505,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-25T20:55:22.647Z",
+      "generatedAt": "2026-12-26T00:55:20.734Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4526,7 +4515,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-25T20:55:22.647Z",
+      "generatedAt": "2026-12-26T00:55:20.734Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4536,16 +4525,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 714,
-      "shortsViews90d": 28443
+      "shortsViews90d": 27726
     },
     "1.2": {
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
