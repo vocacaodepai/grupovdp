@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:31:46.165Z",
+  "generatedAt": "2026-12-27T23:12:21.713Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4011,6 +4011,17 @@
         0,
         2,
         "20261224"
+      ],
+      [
+        333,
+        65,
+        50,
+        0,
+        0,
+        9,
+        1,
+        3,
+        "20261225"
       ]
     ]
   },
@@ -4019,31 +4030,31 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9586
+          "views": 9795
         },
         {
           "label": "Busca no YouTube",
-          "views": 1030
+          "views": 1070
         },
         {
           "label": "Inscritos (feed)",
-          "views": 296
+          "views": 307
         },
         {
           "label": "Notificações",
-          "views": 154
+          "views": 159
         },
         {
           "label": "Vídeos relacionados",
-          "views": 127
+          "views": 131
         },
         {
           "label": "Página do canal",
-          "views": 45
+          "views": 107
         },
         {
           "label": "Outra página do YouTube",
-          "views": 43
+          "views": 45
         },
         {
           "label": "Link externo",
@@ -4057,31 +4068,31 @@
       "ageGender": [
         {
           "label": "65+ · Mulheres",
-          "pct": 33.7
+          "pct": 32.7
         },
         {
           "label": "65+ · Homens",
-          "pct": 30.1
+          "pct": 29.2
         },
         {
           "label": "55-64 · Homens",
-          "pct": 9.2
-        },
-        {
-          "label": "45-54 · Homens",
-          "pct": 8.4
+          "pct": 9
         },
         {
           "label": "55-64 · Mulheres",
-          "pct": 5.5
+          "pct": 8.3
+        },
+        {
+          "label": "45-54 · Homens",
+          "pct": 8.2
         },
         {
           "label": "45-54 · Mulheres",
-          "pct": 4.1
+          "pct": 4
         },
         {
           "label": "35-44 · Mulheres",
-          "pct": 2.8
+          "pct": 2.7
         },
         {
           "label": "35-44 · Homens",
@@ -4091,7 +4102,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 8942
+          "views": 9256
         },
         {
           "label": "Portugal",
@@ -4101,43 +4112,43 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10190
+          "views": 10511
         },
         {
           "label": "TV",
-          "views": 470
+          "views": 479
         },
         {
           "label": "Computador",
-          "views": 467
+          "views": 468
         },
         {
           "label": "Tablet",
-          "views": 198
+          "views": 200
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10453
+          "views": 10754
         },
         {
           "label": "Página de exibição",
-          "views": 682
+          "views": 707
         },
         {
           "label": "Explorar/Início",
-          "views": 190
+          "views": 197
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 10835
+          "views": 11086
         },
         {
           "label": "Inscritos",
-          "views": 490
+          "views": 572
         }
       ]
     }
@@ -4145,35 +4156,35 @@
   "itemVideos": {
     "2.2": [
       {
+        "id": "6eZxbqs2k5A",
+        "title": "Caminho 170 — Coração | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/6eZxbqs2k5A/mqdefault.jpg",
+        "views": 1205,
+        "likes": 23,
+        "comments": 2,
+        "minutes": 51,
+        "subsGained": 0,
+        "avgDuration": 11
+      },
+      {
         "id": "hIRTuJFegXA",
         "title": "Caminho 175 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/hIRTuJFegXA/mqdefault.jpg",
-        "views": 1225,
-        "likes": 21,
+        "views": 1194,
+        "likes": 22,
         "comments": 1,
         "minutes": 41,
         "subsGained": 2,
         "avgDuration": 10
       },
       {
-        "id": "6eZxbqs2k5A",
-        "title": "Caminho 170 — Coração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/6eZxbqs2k5A/mqdefault.jpg",
-        "views": 1203,
-        "likes": 23,
-        "comments": 2,
-        "minutes": 50,
-        "subsGained": 0,
-        "avgDuration": 11
-      },
-      {
         "id": "dYj001Wl1Ao",
         "title": "Caminho 163 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/dYj001Wl1Ao/mqdefault.jpg",
-        "views": 1161,
+        "views": 1165,
         "likes": 70,
         "comments": 0,
-        "minutes": 89,
+        "minutes": 91,
         "subsGained": 6,
         "avgDuration": 13
       },
@@ -4181,10 +4192,10 @@
         "id": "b5jkuROYAcI",
         "title": "Caminho 173 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/b5jkuROYAcI/mqdefault.jpg",
-        "views": 956,
+        "views": 958,
         "likes": 15,
         "comments": 0,
-        "minutes": 55,
+        "minutes": 56,
         "subsGained": 3,
         "avgDuration": 15
       },
@@ -4192,10 +4203,10 @@
         "id": "h05xNCJubdY",
         "title": "Caminho 166 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/h05xNCJubdY/mqdefault.jpg",
-        "views": 882,
+        "views": 883,
         "likes": 47,
         "comments": 0,
-        "minutes": 57,
+        "minutes": 58,
         "subsGained": 7,
         "avgDuration": 13
       },
@@ -4203,7 +4214,7 @@
         "id": "UiP1LwuDLHA",
         "title": "Caminho 165 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/UiP1LwuDLHA/mqdefault.jpg",
-        "views": 875,
+        "views": 877,
         "likes": 52,
         "comments": 0,
         "minutes": 73,
@@ -4214,7 +4225,7 @@
         "id": "pmkA8oRPrsM",
         "title": "Caminho 162 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/pmkA8oRPrsM/mqdefault.jpg",
-        "views": 760,
+        "views": 763,
         "likes": 45,
         "comments": 0,
         "minutes": 127,
@@ -4225,10 +4236,10 @@
         "id": "CjjuhGvFmb8",
         "title": "Caminho 176 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/CjjuhGvFmb8/mqdefault.jpg",
-        "views": 662,
-        "likes": 8,
+        "views": 679,
+        "likes": 9,
         "comments": 0,
-        "minutes": 29,
+        "minutes": 31,
         "subsGained": 0,
         "avgDuration": 26
       },
@@ -4236,10 +4247,10 @@
         "id": "05YeAjCBzno",
         "title": "Caminho 164 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/05YeAjCBzno/mqdefault.jpg",
-        "views": 623,
+        "views": 626,
         "likes": 44,
         "comments": 2,
-        "minutes": 66,
+        "minutes": 67,
         "subsGained": 2,
         "avgDuration": 20
       },
@@ -4247,10 +4258,10 @@
         "id": "Lq_bNxQ_IWc",
         "title": "Caminho 171 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/Lq_bNxQ_IWc/mqdefault.jpg",
-        "views": 458,
+        "views": 471,
         "likes": 8,
         "comments": 0,
-        "minutes": 17,
+        "minutes": 18,
         "subsGained": 3,
         "avgDuration": 9
       },
@@ -4258,10 +4269,10 @@
         "id": "d9kpAchizOA",
         "title": "Caminho 169 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/d9kpAchizOA/mqdefault.jpg",
-        "views": 403,
+        "views": 410,
         "likes": 31,
         "comments": 0,
-        "minutes": 43,
+        "minutes": 44,
         "subsGained": 1,
         "avgDuration": 25
       },
@@ -4269,21 +4280,21 @@
         "id": "TUXYp-DTr8g",
         "title": "Caminho 172 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/TUXYp-DTr8g/mqdefault.jpg",
-        "views": 331,
-        "likes": 12,
+        "views": 335,
+        "likes": 13,
         "comments": 0,
         "minutes": 12,
         "subsGained": 0,
-        "avgDuration": 11
+        "avgDuration": 12
       },
       {
         "id": "OPRnP0AUBqY",
         "title": "Caminho 168 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/OPRnP0AUBqY/mqdefault.jpg",
-        "views": 327,
+        "views": 329,
         "likes": 26,
         "comments": 0,
-        "minutes": 30,
+        "minutes": 31,
         "subsGained": 0,
         "avgDuration": 18
       },
@@ -4291,18 +4302,18 @@
         "id": "pY2QdzpAhMo",
         "title": "Caminho 174 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/pY2QdzpAhMo/mqdefault.jpg",
-        "views": 262,
+        "views": 265,
         "likes": 12,
         "comments": 0,
-        "minutes": 20,
+        "minutes": 21,
         "subsGained": 0,
-        "avgDuration": 32
+        "avgDuration": 31
       },
       {
         "id": "tk89lVQSWX0",
         "title": "Caminho 167 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/tk89lVQSWX0/mqdefault.jpg",
-        "views": 259,
+        "views": 260,
         "likes": 18,
         "comments": 0,
         "minutes": 16,
@@ -4312,16 +4323,6 @@
     ]
   },
   "videoDaily": {
-    "hIRTuJFegXA": [
-      [
-        1044,
-        "20261223"
-      ],
-      [
-        181,
-        "20261224"
-      ]
-    ],
     "6eZxbqs2k5A": [
       [
         1045,
@@ -4350,6 +4351,24 @@
       [
         4,
         "20261224"
+      ],
+      [
+        2,
+        "20261225"
+      ]
+    ],
+    "hIRTuJFegXA": [
+      [
+        1008,
+        "20261223"
+      ],
+      [
+        181,
+        "20261224"
+      ],
+      [
+        5,
+        "20261225"
       ]
     ],
     "dYj001Wl1Ao": [
@@ -4408,6 +4427,10 @@
       [
         0,
         "20261224"
+      ],
+      [
+        4,
+        "20261225"
       ]
     ],
     "b5jkuROYAcI": [
@@ -4426,6 +4449,10 @@
       [
         0,
         "20261224"
+      ],
+      [
+        2,
+        "20261225"
       ]
     ],
     "h05xNCJubdY": [
@@ -4472,6 +4499,10 @@
       [
         0,
         "20261224"
+      ],
+      [
+        1,
+        "20261225"
       ]
     ],
     "UiP1LwuDLHA": [
@@ -4522,6 +4553,10 @@
       [
         0,
         "20261224"
+      ],
+      [
+        2,
+        "20261225"
       ]
     ]
   },
@@ -4529,7 +4564,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-27T19:31:46.205Z",
+      "generatedAt": "2026-12-27T23:12:21.762Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4539,7 +4574,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-27T19:31:46.205Z",
+      "generatedAt": "2026-12-27T23:12:21.762Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4554,8 +4589,8 @@
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
-      "watchHours12m": 715,
-      "shortsViews90d": 27822
+      "watchHours12m": 716,
+      "shortsViews90d": 28143
     },
     "1.2": {
       "asOf": "2026-12-27",
