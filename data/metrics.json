@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-26T22:29:40.601Z",
+  "generatedAt": "2026-12-27T01:50:35.221Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260928"
-      ],
       [
         "7",
         "20260929"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261226"
+      ],
+      [
+        "8",
+        "20261227"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "779",
-        "20260928"
-      ],
-      [
         "781",
         "20260929"
       ],
@@ -3540,6 +3536,10 @@
       [
         "877",
         "20261226"
+      ],
+      [
+        "877",
+        "20261227"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        29,
-        3,
-        14,
-        0,
-        0,
-        -3,
-        0,
-        2,
-        "20261127"
-      ],
       [
         47,
         11,
@@ -4030,15 +4019,15 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9628
+          "views": 9623
         },
         {
           "label": "Busca no YouTube",
-          "views": 1049
+          "views": 1028
         },
         {
           "label": "Inscritos (feed)",
-          "views": 298
+          "views": 296
         },
         {
           "label": "Notificações",
@@ -4112,15 +4101,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10242
+          "views": 10221
         },
         {
           "label": "TV",
-          "views": 476
+          "views": 471
         },
         {
           "label": "Computador",
-          "views": 470
+          "views": 467
         },
         {
           "label": "Tablet",
@@ -4130,25 +4119,25 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10507
+          "views": 10489
         },
         {
           "label": "Página de exibição",
-          "views": 692
+          "views": 682
         },
         {
           "label": "Explorar/Início",
-          "views": 191
+          "views": 190
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 10895
+          "views": 10871
         },
         {
           "label": "Inscritos",
-          "views": 495
+          "views": 490
         }
       ]
     }
@@ -4302,7 +4291,7 @@
         "id": "pY2QdzpAhMo",
         "title": "Caminho 174 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/pY2QdzpAhMo/mqdefault.jpg",
-        "views": 266,
+        "views": 262,
         "likes": 12,
         "comments": 0,
         "minutes": 20,
@@ -4540,7 +4529,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-26T22:29:40.641Z",
+      "generatedAt": "2026-12-27T01:50:35.273Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4550,7 +4539,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-26T22:29:40.641Z",
+      "generatedAt": "2026-12-27T01:50:35.273Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4560,16 +4549,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-27",
       "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 715,
-      "shortsViews90d": 28595
+      "shortsViews90d": 27826
     },
     "1.2": {
-      "asOf": "2026-12-26",
+      "asOf": "2026-12-27",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
