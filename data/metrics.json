@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:50:35.221Z",
+  "generatedAt": "2026-12-27T07:52:35.334Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4019,11 +4019,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9623
+          "views": 9586
         },
         {
           "label": "Busca no YouTube",
-          "views": 1028
+          "views": 1030
         },
         {
           "label": "Inscritos (feed)",
@@ -4043,7 +4043,7 @@
         },
         {
           "label": "Outra página do YouTube",
-          "views": 44
+          "views": 43
         },
         {
           "label": "Link externo",
@@ -4101,11 +4101,11 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10221
+          "views": 10190
         },
         {
           "label": "TV",
-          "views": 471
+          "views": 470
         },
         {
           "label": "Computador",
@@ -4113,13 +4113,13 @@
         },
         {
           "label": "Tablet",
-          "views": 202
+          "views": 198
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10489
+          "views": 10453
         },
         {
           "label": "Página de exibição",
@@ -4133,7 +4133,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 10871
+          "views": 10835
         },
         {
           "label": "Inscritos",
@@ -4529,7 +4529,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-27T01:50:35.273Z",
+      "generatedAt": "2026-12-27T07:52:35.375Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4539,7 +4539,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-27T01:50:35.273Z",
+      "generatedAt": "2026-12-27T07:52:35.375Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4555,7 +4555,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 715,
-      "shortsViews90d": 27826
+      "shortsViews90d": 27822
     },
     "1.2": {
       "asOf": "2026-12-27",
@@ -5055,6 +5055,10 @@
           [
             "877.0",
             "20261226"
+          ],
+          [
+            "877.0",
+            "20261227"
           ]
         ]
       },
@@ -5174,6 +5178,10 @@
           [
             "8.0",
             "20261226"
+          ],
+          [
+            "8.0",
+            "20261227"
           ]
         ]
       },
@@ -5255,6 +5263,10 @@
           [
             "2.0",
             "20261226"
+          ],
+          [
+            "2.0",
+            "20261227"
           ]
         ]
       },
@@ -5483,6 +5495,10 @@
           [
             "1.0",
             "20261226"
+          ],
+          [
+            "1.0",
+            "20261227"
           ]
         ]
       },
@@ -5539,6 +5555,10 @@
           [
             "6.0",
             "20261226"
+          ],
+          [
+            "6.0",
+            "20261227"
           ]
         ]
       },
@@ -5747,6 +5767,10 @@
           [
             "244.0",
             "20261226"
+          ],
+          [
+            "244.0",
+            "20261227"
           ]
         ]
       },
@@ -5954,6 +5978,10 @@
           [
             "16.0",
             "20261226"
+          ],
+          [
+            "16.0",
+            "20261227"
           ]
         ]
       },
@@ -6138,6 +6166,10 @@
           [
             "11.0",
             "20261226"
+          ],
+          [
+            "11.0",
+            "20261227"
           ]
         ]
       },
@@ -6278,6 +6310,10 @@
           [
             "58.0",
             "20261226"
+          ],
+          [
+            "60.0",
+            "20261227"
           ]
         ]
       },
@@ -6354,6 +6390,10 @@
           [
             "2.0",
             "20261226"
+          ],
+          [
+            "2.0",
+            "20261227"
           ]
         ]
       },
