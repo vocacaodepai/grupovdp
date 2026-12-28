@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-27T23:12:21.713Z",
+  "generatedAt": "2026-12-28T02:52:27.108Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260929"
-      ],
       [
         "7",
         "20260930"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261227"
+      ],
+      [
+        "8",
+        "20261228"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "781",
-        "20260929"
-      ],
-      [
         "787",
         "20260930"
       ],
@@ -3540,6 +3536,10 @@
       [
         "877",
         "20261227"
+      ],
+      [
+        "877",
+        "20261228"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        47,
-        11,
-        31,
-        0,
-        0,
-        1,
-        0,
-        1,
-        "20261128"
-      ],
       [
         21,
         2,
@@ -4030,15 +4019,15 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9795
+          "views": 9794
         },
         {
           "label": "Busca no YouTube",
-          "views": 1070
+          "views": 1032
         },
         {
           "label": "Inscritos (feed)",
-          "views": 307
+          "views": 303
         },
         {
           "label": "Notificações",
@@ -4102,7 +4091,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 9256
+          "views": 9231
         },
         {
           "label": "Portugal",
@@ -4112,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10511
+          "views": 10472
         },
         {
           "label": "TV",
@@ -4120,35 +4109,35 @@
         },
         {
           "label": "Computador",
-          "views": 468
+          "views": 464
         },
         {
           "label": "Tablet",
-          "views": 200
+          "views": 196
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10754
+          "views": 10729
         },
         {
           "label": "Página de exibição",
-          "views": 707
+          "views": 687
         },
         {
           "label": "Explorar/Início",
-          "views": 197
+          "views": 195
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11086
+          "views": 11040
         },
         {
           "label": "Inscritos",
-          "views": 572
+          "views": 571
         }
       ]
     }
@@ -4564,7 +4553,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-27T23:12:21.762Z",
+      "generatedAt": "2026-12-28T02:52:27.152Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4574,7 +4563,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-27T23:12:21.762Z",
+      "generatedAt": "2026-12-28T02:52:27.152Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4584,16 +4573,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-27",
+      "asOf": "2026-12-28",
       "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 716,
-      "shortsViews90d": 28143
+      "shortsViews90d": 27273
     },
     "1.2": {
-      "asOf": "2026-12-27",
+      "asOf": "2026-12-28",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
