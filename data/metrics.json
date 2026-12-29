@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-28T21:09:48.108Z",
+  "generatedAt": "2026-12-29T03:41:53.410Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "7",
-        "20260930"
-      ],
       [
         "8",
         "20261001"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261228"
+      ],
+      [
+        "8",
+        "20261229"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "787",
-        "20260930"
-      ],
-      [
         "790",
         "20261001"
       ],
@@ -3540,6 +3536,10 @@
       [
         "878",
         "20261228"
+      ],
+      [
+        "878",
+        "20261229"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        21,
-        2,
-        12,
-        0,
-        0,
-        1,
-        0,
-        0,
-        "20261129"
-      ],
       [
         25,
         4,
@@ -4034,11 +4023,11 @@
         },
         {
           "label": "Busca no YouTube",
-          "views": 1088
+          "views": 1069
         },
         {
           "label": "Inscritos (feed)",
-          "views": 322
+          "views": 321
         },
         {
           "label": "Notificações",
@@ -4112,15 +4101,15 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10525
+          "views": 10509
         },
         {
           "label": "TV",
-          "views": 489
+          "views": 487
         },
         {
           "label": "Computador",
-          "views": 474
+          "views": 471
         },
         {
           "label": "Tablet",
@@ -4130,21 +4119,21 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10751
+          "views": 10739
         },
         {
           "label": "Página de exibição",
-          "views": 729
+          "views": 721
         },
         {
           "label": "Explorar/Início",
-          "views": 203
+          "views": 202
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11075
+          "views": 11054
         },
         {
           "label": "Inscritos",
@@ -4170,7 +4159,7 @@
         "id": "hIRTuJFegXA",
         "title": "Caminho 175 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/hIRTuJFegXA/mqdefault.jpg",
-        "views": 1199,
+        "views": 1189,
         "likes": 23,
         "comments": 1,
         "minutes": 41,
@@ -4236,7 +4225,7 @@
         "id": "CjjuhGvFmb8",
         "title": "Caminho 176 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/CjjuhGvFmb8/mqdefault.jpg",
-        "views": 685,
+        "views": 661,
         "likes": 9,
         "comments": 0,
         "minutes": 31,
@@ -4367,7 +4356,7 @@
         "20261223"
       ],
       [
-        181,
+        171,
         "20261224"
       ],
       [
@@ -4588,7 +4577,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-28T21:09:48.159Z",
+      "generatedAt": "2026-12-29T03:41:53.459Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4598,7 +4587,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-28T21:09:48.159Z",
+      "generatedAt": "2026-12-29T03:41:53.459Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4608,16 +4597,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "subscribers": 878,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 716,
-      "shortsViews90d": 27329
+      "shortsViews90d": 26837
     },
     "1.2": {
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
@@ -5122,6 +5111,10 @@
           [
             "877.0",
             "20261228"
+          ],
+          [
+            "878.0",
+            "20261229"
           ]
         ]
       },
@@ -5249,6 +5242,10 @@
           [
             "8.0",
             "20261228"
+          ],
+          [
+            "8.0",
+            "20261229"
           ]
         ]
       },
@@ -5338,6 +5335,10 @@
           [
             "2.0",
             "20261228"
+          ],
+          [
+            "2.0",
+            "20261229"
           ]
         ]
       },
@@ -5574,6 +5575,10 @@
           [
             "1.0",
             "20261228"
+          ],
+          [
+            "1.0",
+            "20261229"
           ]
         ]
       },
@@ -5638,6 +5643,10 @@
           [
             "6.0",
             "20261228"
+          ],
+          [
+            "6.0",
+            "20261229"
           ]
         ]
       },
@@ -5854,6 +5863,10 @@
           [
             "245.0",
             "20261228"
+          ],
+          [
+            "245.0",
+            "20261229"
           ]
         ]
       },
@@ -6069,6 +6082,10 @@
           [
             "16.0",
             "20261228"
+          ],
+          [
+            "16.0",
+            "20261229"
           ]
         ]
       },
@@ -6261,6 +6278,10 @@
           [
             "11.0",
             "20261228"
+          ],
+          [
+            "12.0",
+            "20261229"
           ]
         ]
       },
@@ -6409,6 +6430,10 @@
           [
             "61.0",
             "20261228"
+          ],
+          [
+            "62.0",
+            "20261229"
           ]
         ]
       },
@@ -6493,6 +6518,10 @@
           [
             "2.0",
             "20261228"
+          ],
+          [
+            "2.0",
+            "20261229"
           ]
         ]
       },
