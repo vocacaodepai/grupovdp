@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:41:53.410Z",
+  "generatedAt": "2026-12-29T11:43:10.920Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3538,7 +3538,7 @@
         "20261228"
       ],
       [
-        "878",
+        "877",
         "20261229"
       ]
     ],
@@ -4019,7 +4019,7 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9770
+          "views": 9769
         },
         {
           "label": "Busca no YouTube",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10509
+          "views": 10508
         },
         {
           "label": "TV",
@@ -4119,7 +4119,7 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10739
+          "views": 10738
         },
         {
           "label": "Página de exibição",
@@ -4133,7 +4133,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11054
+          "views": 11053
         },
         {
           "label": "Inscritos",
@@ -4577,7 +4577,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-29T03:41:53.459Z",
+      "generatedAt": "2026-12-29T11:43:10.976Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4587,7 +4587,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-29T03:41:53.459Z",
+      "generatedAt": "2026-12-29T11:43:10.976Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4598,12 +4598,12 @@
   "monetization": {
     "2.2": {
       "asOf": "2026-12-29",
-      "subscribers": 878,
+      "subscribers": 877,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 716,
-      "shortsViews90d": 26837
+      "shortsViews90d": 26803
     },
     "1.2": {
       "asOf": "2026-12-29",
