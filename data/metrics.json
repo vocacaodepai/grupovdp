@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:20:50.728Z",
+  "generatedAt": "2026-12-30T21:29:28.195Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -3991,7 +3991,7 @@
         "20261225"
       ],
       [
-        106,
+        105,
         32,
         53,
         0,
@@ -4011,6 +4011,17 @@
         0,
         1,
         "20261227"
+      ],
+      [
+        408,
+        174,
+        111,
+        0,
+        1,
+        18,
+        2,
+        2,
+        "20261228"
       ]
     ]
   },
@@ -4019,27 +4030,27 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 9769
+          "views": 10050
         },
         {
           "label": "Busca no YouTube",
-          "views": 1097
+          "views": 1158
         },
         {
           "label": "Inscritos (feed)",
-          "views": 333
+          "views": 365
         },
         {
           "label": "Notificações",
-          "views": 174
+          "views": 189
         },
         {
           "label": "Vídeos relacionados",
-          "views": 143
+          "views": 149
         },
         {
           "label": "Página do canal",
-          "views": 109
+          "views": 116
         },
         {
           "label": "Outra página do YouTube",
@@ -4047,7 +4058,7 @@
         },
         {
           "label": "Link externo",
-          "views": 21
+          "views": 25
         }
       ]
     }
@@ -4091,7 +4102,7 @@
       "countries": [
         {
           "label": "Brasil",
-          "views": 9327
+          "views": 9670
         },
         {
           "label": "Portugal",
@@ -4101,43 +4112,47 @@
       "device": [
         {
           "label": "Celular",
-          "views": 10563
+          "views": 10921
         },
         {
           "label": "TV",
-          "views": 490
+          "views": 516
         },
         {
           "label": "Computador",
-          "views": 466
+          "views": 479
         },
         {
           "label": "Tablet",
-          "views": 196
+          "views": 207
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 10768
+          "views": 11110
         },
         {
           "label": "Página de exibição",
-          "views": 737
+          "views": 784
         },
         {
           "label": "Explorar/Início",
-          "views": 210
+          "views": 228
+        },
+        {
+          "label": "Incorporado em site",
+          "views": 1
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11081
+          "views": 11429
         },
         {
           "label": "Inscritos",
-          "views": 634
+          "views": 694
         }
       ]
     }
@@ -4159,7 +4174,7 @@
         "id": "hIRTuJFegXA",
         "title": "Caminho 175 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/hIRTuJFegXA/mqdefault.jpg",
-        "views": 1191,
+        "views": 1193,
         "likes": 23,
         "comments": 1,
         "minutes": 41,
@@ -4170,7 +4185,7 @@
         "id": "dYj001Wl1Ao",
         "title": "Caminho 163 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/dYj001Wl1Ao/mqdefault.jpg",
-        "views": 1165,
+        "views": 1166,
         "likes": 70,
         "comments": 0,
         "minutes": 91,
@@ -4181,7 +4196,7 @@
         "id": "b5jkuROYAcI",
         "title": "Caminho 173 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/b5jkuROYAcI/mqdefault.jpg",
-        "views": 959,
+        "views": 961,
         "likes": 15,
         "comments": 0,
         "minutes": 56,
@@ -4225,7 +4240,7 @@
         "id": "CjjuhGvFmb8",
         "title": "Caminho 176 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/CjjuhGvFmb8/mqdefault.jpg",
-        "views": 664,
+        "views": 667,
         "likes": 9,
         "comments": 0,
         "minutes": 31,
@@ -4247,10 +4262,10 @@
         "id": "Lq_bNxQ_IWc",
         "title": "Caminho 171 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/Lq_bNxQ_IWc/mqdefault.jpg",
-        "views": 475,
+        "views": 478,
         "likes": 8,
         "comments": 0,
-        "minutes": 18,
+        "minutes": 19,
         "subsGained": 3,
         "avgDuration": 9
       },
@@ -4258,7 +4273,7 @@
         "id": "d9kpAchizOA",
         "title": "Caminho 169 — Coração | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/d9kpAchizOA/mqdefault.jpg",
-        "views": 412,
+        "views": 413,
         "likes": 31,
         "comments": 0,
         "minutes": 45,
@@ -4269,7 +4284,7 @@
         "id": "TUXYp-DTr8g",
         "title": "Caminho 172 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/TUXYp-DTr8g/mqdefault.jpg",
-        "views": 340,
+        "views": 342,
         "likes": 13,
         "comments": 0,
         "minutes": 13,
@@ -4288,26 +4303,26 @@
         "avgDuration": 18
       },
       {
+        "id": "EFhJ56UASeE",
+        "title": "Caminho 180 — Mortificação | São Josemaría Escrivá",
+        "thumb": "https://i.ytimg.com/vi/EFhJ56UASeE/mqdefault.jpg",
+        "views": 307,
+        "likes": 13,
+        "comments": 1,
+        "minutes": 14,
+        "subsGained": 0,
+        "avgDuration": 10
+      },
+      {
         "id": "pY2QdzpAhMo",
         "title": "Caminho 174 — Mortificação | São Josemaría Escrivá",
         "thumb": "https://i.ytimg.com/vi/pY2QdzpAhMo/mqdefault.jpg",
-        "views": 277,
+        "views": 282,
         "likes": 12,
         "comments": 0,
-        "minutes": 21,
+        "minutes": 22,
         "subsGained": 0,
-        "avgDuration": 30
-      },
-      {
-        "id": "tk89lVQSWX0",
-        "title": "Caminho 167 — Coração | São Josemaría Escrivá",
-        "thumb": "https://i.ytimg.com/vi/tk89lVQSWX0/mqdefault.jpg",
-        "views": 260,
-        "likes": 18,
-        "comments": 0,
-        "minutes": 16,
-        "subsGained": 0,
-        "avgDuration": 18
+        "avgDuration": 29
       }
     ]
   },
@@ -4352,6 +4367,10 @@
       [
         0,
         "20261227"
+      ],
+      [
+        0,
+        "20261228"
       ]
     ],
     "hIRTuJFegXA": [
@@ -4374,6 +4393,10 @@
       [
         2,
         "20261227"
+      ],
+      [
+        2,
+        "20261228"
       ]
     ],
     "dYj001Wl1Ao": [
@@ -4444,6 +4467,10 @@
       [
         0,
         "20261227"
+      ],
+      [
+        1,
+        "20261228"
       ]
     ],
     "b5jkuROYAcI": [
@@ -4474,6 +4501,10 @@
       [
         0,
         "20261227"
+      ],
+      [
+        2,
+        "20261228"
       ]
     ],
     "h05xNCJubdY": [
@@ -4532,6 +4563,10 @@
       [
         0,
         "20261227"
+      ],
+      [
+        0,
+        "20261228"
       ]
     ],
     "UiP1LwuDLHA": [
@@ -4594,6 +4629,10 @@
       [
         0,
         "20261227"
+      ],
+      [
+        0,
+        "20261228"
       ]
     ]
   },
@@ -4601,7 +4640,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-30T15:20:50.780Z",
+      "generatedAt": "2026-12-30T21:29:28.245Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4611,7 +4650,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-30T15:20:50.780Z",
+      "generatedAt": "2026-12-30T21:29:28.245Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4626,8 +4665,8 @@
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
-      "watchHours12m": 717,
-      "shortsViews90d": 26338
+      "watchHours12m": 720,
+      "shortsViews90d": 26708
     },
     "1.2": {
       "asOf": "2026-12-30",
