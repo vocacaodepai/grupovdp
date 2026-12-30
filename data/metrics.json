@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:41:39.319Z",
+  "generatedAt": "2026-12-30T07:20:50.049Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4109,7 +4109,7 @@
         },
         {
           "label": "Computador",
-          "views": 467
+          "views": 466
         },
         {
           "label": "Tablet",
@@ -4123,17 +4123,17 @@
         },
         {
           "label": "Página de exibição",
-          "views": 740
+          "views": 737
         },
         {
           "label": "Explorar/Início",
-          "views": 208
+          "views": 210
         }
       ],
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11082
+          "views": 11081
         },
         {
           "label": "Inscritos",
@@ -4601,7 +4601,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-30T00:41:39.369Z",
+      "generatedAt": "2026-12-30T07:20:50.100Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4611,7 +4611,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-30T00:41:39.369Z",
+      "generatedAt": "2026-12-30T07:20:50.100Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4627,7 +4627,7 @@
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 717,
-      "shortsViews90d": 26339
+      "shortsViews90d": 26338
     },
     "1.2": {
       "asOf": "2026-12-30",
@@ -5139,6 +5139,10 @@
           [
             "878.0",
             "20261229"
+          ],
+          [
+            "878.0",
+            "20261230"
           ]
         ]
       },
@@ -5270,6 +5274,10 @@
           [
             "8.0",
             "20261229"
+          ],
+          [
+            "8.0",
+            "20261230"
           ]
         ]
       },
@@ -5363,6 +5371,10 @@
           [
             "2.0",
             "20261229"
+          ],
+          [
+            "2.0",
+            "20261230"
           ]
         ]
       },
@@ -5603,6 +5615,10 @@
           [
             "1.0",
             "20261229"
+          ],
+          [
+            "1.0",
+            "20261230"
           ]
         ]
       },
@@ -5671,6 +5687,10 @@
           [
             "6.0",
             "20261229"
+          ],
+          [
+            "7.0",
+            "20261230"
           ]
         ]
       },
@@ -5891,6 +5911,10 @@
           [
             "245.0",
             "20261229"
+          ],
+          [
+            "245.0",
+            "20261230"
           ]
         ]
       },
@@ -6110,6 +6134,10 @@
           [
             "16.0",
             "20261229"
+          ],
+          [
+            "16.0",
+            "20261230"
           ]
         ]
       },
@@ -6306,6 +6334,10 @@
           [
             "12.0",
             "20261229"
+          ],
+          [
+            "14.0",
+            "20261230"
           ]
         ]
       },
@@ -6458,6 +6490,10 @@
           [
             "62.0",
             "20261229"
+          ],
+          [
+            "62.0",
+            "20261230"
           ]
         ]
       },
@@ -6546,6 +6582,10 @@
           [
             "2.0",
             "20261229"
+          ],
+          [
+            "2.0",
+            "20261230"
           ]
         ]
       },
