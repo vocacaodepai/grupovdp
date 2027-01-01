@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:01:03.109Z",
+  "generatedAt": "2027-01-01T10:54:19.416Z",
   "snapshotRows": {
     "1.2": [
       [
@@ -4019,11 +4019,11 @@
       "traffic": [
         {
           "label": "Shorts",
-          "views": 10162
+          "views": 10157
         },
         {
           "label": "Busca no YouTube",
-          "views": 1194
+          "views": 1195
         },
         {
           "label": "Inscritos (feed)",
@@ -4035,7 +4035,7 @@
         },
         {
           "label": "Vídeos relacionados",
-          "views": 157
+          "views": 159
         },
         {
           "label": "Página do canal",
@@ -4101,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 11096
+          "views": 11093
         },
         {
           "label": "TV",
@@ -4113,21 +4113,21 @@
         },
         {
           "label": "Tablet",
-          "views": 210
+          "views": 209
         }
       ],
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 11253
+          "views": 11249
         },
         {
           "label": "Página de exibição",
-          "views": 820
+          "views": 818
         },
         {
           "label": "Explorar/Início",
-          "views": 235
+          "views": 237
         },
         {
           "label": "Incorporado em site",
@@ -4137,7 +4137,7 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11579
+          "views": 11575
         },
         {
           "label": "Inscritos",
@@ -4653,7 +4653,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2027-01-01T03:01:03.160Z",
+      "generatedAt": "2027-01-01T10:54:19.746Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4663,7 +4663,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2027-01-01T03:01:03.160Z",
+      "generatedAt": "2027-01-01T10:54:19.746Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -5199,6 +5199,10 @@
           [
             "883.0",
             "20261231"
+          ],
+          [
+            "884.0",
+            "20270101"
           ]
         ]
       },
@@ -5338,6 +5342,10 @@
           [
             "8.0",
             "20261231"
+          ],
+          [
+            "8.0",
+            "20270101"
           ]
         ]
       },
@@ -5439,6 +5447,10 @@
           [
             "2.0",
             "20261231"
+          ],
+          [
+            "2.0",
+            "20270101"
           ]
         ]
       },
@@ -5687,6 +5699,10 @@
           [
             "1.0",
             "20261231"
+          ],
+          [
+            "1.0",
+            "20270101"
           ]
         ]
       },
@@ -5763,6 +5779,10 @@
           [
             "14.0",
             "20261231"
+          ],
+          [
+            "15.0",
+            "20270101"
           ]
         ]
       },
@@ -5991,6 +6011,10 @@
           [
             "245.0",
             "20261231"
+          ],
+          [
+            "245.0",
+            "20270101"
           ]
         ]
       },
@@ -6218,6 +6242,10 @@
           [
             "16.0",
             "20261231"
+          ],
+          [
+            "16.0",
+            "20270101"
           ]
         ]
       },
@@ -6422,6 +6450,10 @@
           [
             "18.0",
             "20261231"
+          ],
+          [
+            "19.0",
+            "20270101"
           ]
         ]
       },
@@ -6582,6 +6614,10 @@
           [
             "63.0",
             "20261231"
+          ],
+          [
+            "63.0",
+            "20270101"
           ]
         ]
       },
@@ -6678,6 +6714,10 @@
           [
             "2.0",
             "20261231"
+          ],
+          [
+            "2.0",
+            "20270101"
           ]
         ]
       },
