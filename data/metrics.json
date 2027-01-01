@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-31T22:25:32.221Z",
+  "generatedAt": "2027-01-01T03:01:03.109Z",
   "snapshotRows": {
     "1.2": [
-      [
-        "8",
-        "20261003"
-      ],
       [
         "8",
         "20261004"
@@ -361,6 +357,10 @@
       [
         "8",
         "20261231"
+      ],
+      [
+        "8",
+        "20270101"
       ]
     ],
     "2.1": [
@@ -3182,10 +3182,6 @@
     ],
     "2.2subs": [
       [
-        "792",
-        "20261003"
-      ],
-      [
         "793",
         "20261004"
       ],
@@ -3540,6 +3536,10 @@
       [
         "885",
         "20261231"
+      ],
+      [
+        "884",
+        "20270101"
       ]
     ],
     "3.2": [
@@ -3715,17 +3715,6 @@
   },
   "detailRows": {
     "2.2": [
-      [
-        14,
-        0,
-        7,
-        0,
-        1,
-        -1,
-        0,
-        0,
-        "20261202"
-      ],
       [
         33,
         29,
@@ -3982,7 +3971,7 @@
       [
         105,
         32,
-        53,
+        55,
         0,
         0,
         8,
@@ -4034,7 +4023,7 @@
         },
         {
           "label": "Busca no YouTube",
-          "views": 1208
+          "views": 1194
         },
         {
           "label": "Inscritos (feed)",
@@ -4112,7 +4101,7 @@
       "device": [
         {
           "label": "Celular",
-          "views": 11104
+          "views": 11096
         },
         {
           "label": "TV",
@@ -4120,7 +4109,7 @@
         },
         {
           "label": "Computador",
-          "views": 484
+          "views": 478
         },
         {
           "label": "Tablet",
@@ -4130,11 +4119,11 @@
       "playbackLocation": [
         {
           "label": "Feed de Shorts",
-          "views": 11258
+          "views": 11253
         },
         {
           "label": "Página de exibição",
-          "views": 829
+          "views": 820
         },
         {
           "label": "Explorar/Início",
@@ -4148,11 +4137,11 @@
       "subscriptionStatus": [
         {
           "label": "Não inscritos",
-          "views": 11592
+          "views": 11579
         },
         {
           "label": "Inscritos",
-          "views": 731
+          "views": 730
         }
       ]
     }
@@ -4664,7 +4653,7 @@
     "portaldaai": {
       "label": "Portal da AI",
       "domain": "portaldaai.com.br",
-      "generatedAt": "2026-12-31T22:25:32.279Z",
+      "generatedAt": "2027-01-01T03:01:03.160Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4674,7 +4663,7 @@
     "vocacaodemae": {
       "label": "Vocação de Mãe",
       "domain": "vocacaodemae.com.br",
-      "generatedAt": "2026-12-31T22:25:32.279Z",
+      "generatedAt": "2027-01-01T03:01:03.160Z",
       "errors": {
         "ga4": "secret GOOGLE_SA_JSON ausente",
         "searchConsole": "secret GOOGLE_SA_JSON ausente",
@@ -4684,16 +4673,16 @@
   },
   "monetization": {
     "2.2": {
-      "asOf": "2026-12-31",
-      "subscribers": 885,
+      "asOf": "2027-01-01",
+      "subscribers": 884,
       "errors": {
         "revenue": "Analytics API failed: 401 {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Insufficient permission to access this report.\",\n    \"errors\": [\n      {\n        \"mess"
       },
       "watchHours12m": 721,
-      "shortsViews90d": 26373
+      "shortsViews90d": 26275
     },
     "1.2": {
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "subscribers": 8,
       "errors": {
         "watchHours": "Analytics API failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Forbidden\",\n    \"errors\": [\n      {\n        \"message\": \"Forbidden\",\n        \"domain\": ",
